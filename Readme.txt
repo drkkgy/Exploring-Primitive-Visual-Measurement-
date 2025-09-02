@@ -1,3 +1,5 @@
+[![Paper](https://arxiv.org/abs/2501.15144)]
+
 Instructions for Benchmark Dataset Generation and Metric Evaluation
 
 1. Create the Conda Environment
