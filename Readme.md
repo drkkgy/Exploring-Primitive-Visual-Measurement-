@@ -47,6 +47,6 @@ evaluating results for other configurations.
 <details>
   <summary><b>TODO</b></summary>
 
-- [ ] oprimize dataset generation scripts
+- [ ] optimize dataset generation scripts
 
 </details>
