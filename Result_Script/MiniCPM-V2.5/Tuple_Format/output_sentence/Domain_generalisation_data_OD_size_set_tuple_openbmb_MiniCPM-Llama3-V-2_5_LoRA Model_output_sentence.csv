@@ -1,0 +1,610 @@
+,0
+0,"(Circle,quadrant=Q3,center_coordinates=[-80, -78],relative_position=['below and left', 'below and left'], rotation=0, occlusion=No,color=yellow)
+(Rectangle,quadrant=Q1,center_coordinates=[79, 77],relative_position=['above and right', 'above and right'], rotation=15, occlusion=Yes,color=magenta)
+(Square,quadrant=Q1,center_coordinates=[79, 43],relative_position=['above and right', 'below and left'], rotation=30, occlusion=Yes,color=magenta)"
+1,"(Ellipse,quadrant=Q1,center_coordinates=[78, 74],relative_position=['above and right', 'above and right'], rotation=15, occlusion=Yes,color=red)
+(Rectangle,quadrant=Q3,center_coordinates=[-57, -38],relative_position=['below and left', 'below and left'], rotation=30, occlusion=Yes,color=yellow)
+(Square,quadrant=Q3,center_coordinates=[-27, -55],relative_position=['below and left', 'above and right'], rotation=0, occlusion=Yes,color=green)"
+2,"(Ellipse,quadrant=Q1,center_coordinates=[53, 77],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=yellow)
+(Square,quadrant=Q4,center_coordinates=[38, -32],relative_position=['below and left', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=blue)
+(Square,quadrant=Q4,center_coordinates=[20, -61],relative_position=['below and left', 'above and left', 'below and right'], rotation=0, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q2,center_coordinates=[-79, 75.33333333333333],relative_position=['below and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=magenta)"
+3,"(Rectangle,quadrant=Q4,center_coordinates=[80, -78],relative_position=['above and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[72, -86.66666666666667],relative_position=['below and left', 'below and left'], rotation=0, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q4,center_coordinates=[75, -79.5],relative_position=['above and left', 'above and right'], rotation=15, occlusion=Yes,color=red)"
+4,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 55],relative_position=['above and left', 'above and right'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q1,center_coordinates=[-76, 65],relative_position=['below and right', 'above and right'], rotation=15, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-69, -31.666666666666664],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=blue)"
+5,"(Circle,quadrant=Q4,center_coordinates=[80, -76],relative_position=['below and right'], rotation=0, occlusion=No,color=orange)
+(Rectangle,quadrant=Q3,center_coordinates=[-79, -51],relative_position=['above and left'], rotation=30, occlusion=No,color=orange)"
+6,"(Ellipse,quadrant=Q4,center_coordinates=[79, -76],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=No,color=red)
+(Rectangle,quadrant=Q1,center_coordinates=[27, 23],relative_position=['above and left', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q2,center_coordinates=[-59, 20],relative_position=['above and left', 'below and left', 'below and left'], rotation=30, occlusion=Yes,color=yellow)
+(Square,quadrant=Q3,center_coordinates=[-70, -65],relative_position=['above and left', 'below and left', 'below and right'], rotation=30, occlusion=No,color=orange)"
+7,"(Circle,quadrant=Q4,center_coordinates=[74, -25],relative_position=['below and right', 'above and left', 'below and right'], rotation=0, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q1,center_coordinates=[79, 27],relative_position=['above and left', 'above and left', 'below and right'], rotation=15, occlusion=Yes,color=blue)
+(Ellipse,quadrant=Q4,center_coordinates=[68, -39],relative_position=['below and left', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[35, 77],relative_position=['above and left', 'above and right', 'above and left'], rotation=30, occlusion=Yes,color=magenta)"
+8,"(Rectangle,quadrant=Q1,center_coordinates=[33, 45],relative_position=['above and left', 'below and right'], rotation=0, occlusion=No,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[79, 24.666666666666668],relative_position=['below and right', 'below and right'], rotation=0, occlusion=No,color=blue)
+(Square,quadrant=Q2,center_coordinates=[28, 65],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=orange)"
+9,"(Rectangle,quadrant=Q1,center_coordinates=[80, 23],relative_position=['below and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=green)
+(Square,quadrant=Q2,center_coordinates=[-79, 22],relative_position=['above and left', 'above and left', 'above and left'], rotation=15, occlusion=No,color=green)
+(Square,quadrant=Q3,center_coordinates=[-45, -88],relative_position=['below and left', 'below and right', 'below and left'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[72, -79],relative_position=['below and left', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+10,"(Circle,quadrant=Q1,center_coordinates=[60, 80],relative_position=['above and right'], rotation=0, occlusion=No,color=orange)
+(Circle,quadrant=Q4,center_coordinates=[79, -74],relative_position=['below and left'], rotation=0, occlusion=No,color=green)"
+11,"(Rectangle,quadrant=Q1,center_coordinates=[60, 50],relative_position=['below and right', 'above and left'], rotation=15, occlusion=Yes,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[46, 67],relative_position=['above and left', 'above and left'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[65, -28],relative_position=['below and right', 'below and right'], rotation=0, occlusion=No,color=magenta)"
+12,"(Circle,quadrant=Q2,center_coordinates=[-36, 78],relative_position=['above and left', 'below and right', 'above and left'], rotation=0, occlusion=Yes,color=red)
+(Circle,quadrant=Q3,center_coordinates=[-80, -57],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q1,center_coordinates=[48, 37],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q1,center_coordinates=[79, 63],relative_position=['below and right', 'above and right', 'below and left'], rotation=15, occlusion=Yes,color=green)"
+13,"(Ellipse,quadrant=Q4,center_coordinates=[78, -30],relative_position=['below and right', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q1,center_coordinates=[58, 45],relative_position=['above and left', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[48, 75.16666666666667],relative_position=['above and left', 'above and left'], rotation=30, occlusion=Yes,color=magenta)"
+14,"(Ellipse,quadrant=Q4,center_coordinates=[-21, -80],relative_position=['below and left', 'above and left', 'below and right'], rotation=15, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q3,center_coordinates=[-77, -45],relative_position=['above and right', 'above and left', 'above and left'], rotation=30, occlusion=No,color=red)
+(Square,quadrant=Q4,center_coordinates=[31, -76],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q4,center_coordinates=[80, -81.33333333333333],relative_position=['above and right', 'below and right', 'above and left'], rotation=15, occlusion=No,color=blue)"
+15,"(Circle,quadrant=Q4,center_coordinates=[73, -44],relative_position=['below and right', 'below and right'], rotation=0, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-53, 33],relative_position=['above and left', 'above and right'], rotation=30, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-55, -20],relative_position=['above and left', 'below and left'], rotation=30, occlusion=Yes,color=magenta)"
+16,"(Ellipse,quadrant=Q1,center_coordinates=[79, 77],relative_position=['above and right', 'above and right', 'below and right'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q3,center_coordinates=[-78, -30],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=yellow)
+(Square,quadrant=Q2,center_coordinates=[-66, 55],relative_position=['below and left', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=blue)"
+17,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 62],relative_position=['above and left', 'below and left', 'above and left'], rotation=15, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q1,center_coordinates=[50, 59],relative_position=['below and right', 'below and right', 'above and right'], rotation=0, occlusion=No,color=yellow)
+(Triangle,quadrant=Q2,center_coordinates=[-47, 75.66666666666667],relative_position=['above and right', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-54, 78.33333333333333],relative_position=['below and right', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=magenta)"
+18,"(Circle,quadrant=Q3,center_coordinates=[-53, -59],relative_position=['above and right'], rotation=0, occlusion=Yes,color=red)
+(Triangle,quadrant=Q3,center_coordinates=[-80, -78.16666666666667],relative_position=['below and left'], rotation=15, occlusion=Yes,color=blue)"
+19,"(Ellipse,quadrant=Q1,center_coordinates=[28, 61],relative_position=['above and left', 'below and right', 'above and left'], rotation=30, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q1,center_coordinates=[73, 52],relative_position=['below and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q2,center_coordinates=[-79, 58],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q4,center_coordinates=[42, -56.333333333333336],relative_position=['below and right', 'below and left', 'below and right'], rotation=30, occlusion=No,color=red)"
+20,"(Circle,quadrant=Q2,center_coordinates=[-79, 74],relative_position=['above and left', 'above and left', 'above and left'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[26, 55],relative_position=['below and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q3,center_coordinates=[-77, -64],relative_position=['below and right', 'below and left', 'below and right'], rotation=30, occlusion=Yes,color=red)
+(Triangle,quadrant=Q3,center_coordinates=[-29, -78.83333333333333],relative_position=['below and right', 'below and left', 'above and left'], rotation=15, occlusion=Yes,color=orange)"
+21,"(Triangle,quadrant=Q1,center_coordinates=[38, 65.33333333333333],relative_position=['above and right', 'below and right'], rotation=0, occlusion=No,color=green)
+(Triangle,quadrant=Q2,center_coordinates=[-60, 66.33333333333333],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q2,center_coordinates=[-37, 70.16666666666667],relative_position=['above and left', 'above and right'], rotation=15, occlusion=No,color=magenta)"
+22,"(Ellipse,quadrant=Q1,center_coordinates=[35, 60],relative_position=['above and right'], rotation=30, occlusion=No,color=orange)
+(Ellipse,quadrant=Q3,center_coordinates=[-80, -38],relative_position=['below and left'], rotation=15, occlusion=No,color=red)"
+23,"(Ellipse,quadrant=Q1,center_coordinates=[79, 80],relative_position=['above and right', 'above and right'], rotation=30, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q3,center_coordinates=[-40, -21],relative_position=['below and left', 'above and left'], rotation=30, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[53, -73.0],relative_position=['below and left', 'below and right'], rotation=15, occlusion=No,color=red)"
+24,"(Ellipse,quadrant=Q3,center_coordinates=[-78, -64],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[-33, 11],relative_position=['above and right', 'above and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-77, -32],relative_position=['above and right', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=red)
+(Square,quadrant=Q4,center_coordinates=[40, -24],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=No,color=green)"
+25,"(Circle,quadrant=Q4,center_coordinates=[55, -30],relative_position=['below and right', 'below and right'], rotation=0, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q1,center_coordinates=[-80, 76],relative_position=['above and left', 'above and left'], rotation=30, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[73, -41],relative_position=['above and left', 'below and right'], rotation=30, occlusion=Yes,color=red)"
+26,"(Rectangle,quadrant=Q3,center_coordinates=[-25, -79],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=blue)
+(Square,quadrant=Q1,center_coordinates=[76, 45],relative_position=['above and right', 'below and left', 'below and right'], rotation=0, occlusion=Yes,color=blue)
+(Square,quadrant=Q1,center_coordinates=[77, 78],relative_position=['above and right', 'above and right', 'below and right'], rotation=0, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[85, 71.33333333333333],relative_position=['above and left', 'above and left', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+27,"(Ellipse,quadrant=Q1,center_coordinates=[40, 77],relative_position=['above and right', 'above and right'], rotation=30, occlusion=No,color=yellow)
+(Triangle,quadrant=Q3,center_coordinates=[-80, -47.666666666666664],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=orange)"
+28,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 82],relative_position=['above and left', 'above and right'], rotation=30, occlusion=No,color=orange)
+(Square,quadrant=Q3,center_coordinates=[-60, -77],relative_position=['below and right', 'below and right'], rotation=15, occlusion=No,color=blue)
+
+(Ellipse,quadrant=Q2,center_coordinates=[-75, 58],relative_position=['below and left', 'above and left'], rotation=0, occlusion=No,color=magenta)"
+29,"(Ellipse,quadrant=Q4,center_coordinates=[87, -80],relative_position=['below and right', 'above and right'], rotation=0, occlusion=No,color=red)
+(Triangle,quadrant=Q3,center_coordinates=[-78, -82.33333333333333],relative_position=['above and left', 'below and left'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[63, -45.666666666666664],relative_position=['above and left', 'above and right'], rotation=15, occlusion=No,color=black)"
+30,"(Ellipse,quadrant=Q3,center_coordinates=[-80, -51],relative_position=['below and left', 'below and right', 'below and left'], rotation=15, occlusion=No,color=green)
+(Ellipse,quadrant=Q3,center_coordinates=[-77, -47],relative_position=['above and right', 'below and right', 'below and left'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[20, 74.16666666666667],relative_position=['above and right', 'above and left', 'above and right'], rotation=0, occlusion=No,color=blue)
+(Rectangle,quadrant=Q2,center_coordinates=[-24, 58.833333333333336],relative_position=['above and left', 'above and left', 'below and right'], rotation=30, occlusion=No,color=blue)"
+31,"(Circle,quadrant=Q4,center_coordinates=[80, -33],relative_position=['below and right'], rotation=0, occlusion=No,color=blue)
+(Rectangle,quadrant=Q1,center_coordinates=[20, 75],relative_position=['above and left'], rotation=0, occlusion=No,color=green)"
+32,"(Square,quadrant=Q4,center_coordinates=[78, -31],relative_position=['below and right', 'above and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[22, 38.666666666666664],relative_position=['above and left', 'above and right', 'above and right'], rotation=30, occlusion=No,color=red)
+(Triangle,quadrant=Q3,center_coordinates=[-75, -66.5],relative_position=['below and left', 'below and left', 'below and left'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-21, -28.166666666666668],relative_position=['above and left', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+33,"(Ellipse,quadrant=Q3,center_coordinates=[-28, -57],relative_position=['below and left', 'above and right', 'below and left'], rotation=0, occlusion=Yes,color=red)
+(Rectangle,quadrant=Q1,center_coordinates=[77, 66],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q2,center_coordinates=[-76, 18.666666666666664],relative_position=['above and left', 'below and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q4,center_coordinates=[71, -46.5],relative_position=['below and right', 'below and left', 'below and right'], rotation=30, occlusion=No,color=yellow)"
+34,"(Circle,quadrant=Q2,center_coordinates=[-56, 20],relative_position=['below and left', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[27, 31.666666666666668],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q3,center_coordinates=[-79, -77.33333333333333],relative_position=['below and right', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=green)
+(Triangle,quadrant=Q3,center_coordinates=[-62, -45.166666666666664],relative_position=['below and right', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=green)"
+35,"(Rectangle,quadrant=Q4,center_coordinates=[80, -75],relative_position=['below and right'], rotation=30, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q4,center_coordinates=[58, -78.33333333333333],relative_position=['above and left'], rotation=0, occlusion=Yes,color=magenta)"
+36,"(Circle,quadrant=Q1,center_coordinates=[83, 45],relative_position=['above and right', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Circle,quadrant=Q3,center_coordinates=[-76, -77],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-23, 59],relative_position=['above and left', 'above and right', 'below and left'], rotation=15, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[78, 75.16666666666667],relative_position=['above and left', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=magenta)"
+37,"(Rectangle,quadrant=Q2,center_coordinates=[-28, 69],relative_position=['above and left', 'above and right', 'above and left'], rotation=30, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q3,center_coordinates=[-49, -80],relative_position=['below and left', 'below and left', 'below and left'], rotation=30, occlusion=Yes,color=yellow)
+(Triangle,quadrant=Q1,center_coordinates=[24, 34.666666666666664],relative_position=['below and right', 'above and right', 'above and left'], rotation=0, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[78, -74.16666666666667],relative_position=['below and right', 'above and right', 'below and right'], rotation=30, occlusion=No,color=yellow)"
+38,"(Circle,quadrant=Q2,center_coordinates=[-47, 73],relative_position=['above and left', 'above and left'], rotation=0, occlusion=Yes,color=blue)
+(Rectangle,quadrant=Q1,center_coordinates=[48, 27],relative_position=['below and right', 'below and right'], rotation=0, occlusion=Yes,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-49, 77],relative_position=['below and right', 'above and left'], rotation=30, occlusion=Yes,color=blue)"
+39,"(Circle,quadrant=Q1,center_coordinates=[64, 76],relative_position=['above and right', 'above and right'], rotation=0, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q4,center_coordinates=[48, -26],relative_position=['below and left', 'above and right'], rotation=30, occlusion=Yes,color=blue)
+(Rectangle,quadrant=Q4,center_coordinates=[53, -28],relative_position=['below and left', 'below and left'], rotation=15, occlusion=Yes,color=blue)"
+40,"(Circle,quadrant=Q2,center_coordinates=[-80, 68],relative_position=['below and left', 'above and left', 'below and left'], rotation=0, occlusion=No,color=blue)
+(Circle,quadrant=Q1,center_coordinates=[40, 77],relative_position=['above and right', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[22, 42],relative_position=['below and right', 'below and right', 'below and left'], rotation=0, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[37, 70.5],relative_position=['above and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)"
+41,"(Circle,quadrant=Q2,center_coordinates=[-77, 79],relative_position=['above and left', 'above and left', 'above and left'], rotation=0, occlusion=No,color=green)
+(Rectangle,quadrant=Q4,center_coordinates=[68, -29],relative_position=['below and right', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=red)
+(Square,quadrant=Q4,center_coordinates=[74, -52],relative_position=['below and right', 'below and right', 'above and left'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[76, -80.5],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=No,color=orange)"
+42,"(Circle,quadrant=Q2,center_coordinates=[-77, 72],relative_position=['above and left', 'below and right', 'above and left'], rotation=0, occlusion=Yes,color=blue)
+(Square,quadrant=Q1,center_coordinates=[34, 35],relative_position=['below and right', 'below and right', 'above and left'], rotation=0, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q2,center_coordinates=[-26, 23.166666666666668],relative_position=['below and left', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q3,center_coordinates=[-25, -59.833333333333336],relative_position=['below and right', 'below and left', 'below and right'], rotation=15, occlusion=No,color=magenta)"
+43,"(Rectangle,quadrant=Q1,center_coordinates=[80, 72],relative_position=['above and right', 'above and left'], rotation=30, occlusion=Yes,color=blue)
+(Square,quadrant=Q4,center_coordinates=[68, -25],relative_position=['below and left', 'below and left'], rotation=0, occlusion=No,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[79, 38.833333333333336],relative_position=['below and right', 'above and right'], rotation=15, occlusion=Yes,color=blue)"
+44,"(Rectangle,quadrant=Q1,center_coordinates=[68, 78],relative_position=['above and right'], rotation=0, occlusion=Yes,color=green)
+(Square,quadrant=Q1,center_coordinates=[56, 58],relative_position=['below and left'], rotation=15, occlusion=Yes,color=orange)"
+45,"(Circle,quadrant=Q4,center_coordinates=[33, -76],relative_position=['below and right', 'below and right'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q2,center_coordinates=[-71, 80],relative_position=['above and left', 'above and right'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q3,center_coordinates=[-78, -40.666666666666664],relative_position=['above and left', 'below and left'], rotation=0, occlusion=No,color=green)"
+46,"(Circle,quadrant=Q2,center_coordinates=[-48, 71],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=red)
+(Rectangle,quadrant=Q4,center_coordinates=[76, -78],relative_position=['below and right', 'below and right'], rotation=0, occlusion=No,color=green)
+(Square,quadrant=Q4,center_coordinates=[69, -27],relative_position=['below and right', 'above and left'], rotation=0, occlusion=No,color=red)"
+47,"(Ellipse,quadrant=Q2,center_coordinates=[-76, 81],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=red)
+(Ellipse,quadrant=Q3,center_coordinates=[-38, -77],relative_position=['below and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[26, -75.83333333333333],relative_position=['below and right', 'above and right', 'below and left'], rotation=15, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q4,center_coordinates=[31, -61.666666666666664],relative_position=['below and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=blue)"
+48,"(Circle,quadrant=Q1,center_coordinates=[68, 77],relative_position=['above and right', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=orange)
+(Circle,quadrant=Q4,center_coordinates=[88, -27],relative_position=['below and right', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-80, -43],relative_position=['below and left', 'below and right', 'below and left'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[78, -24],relative_position=['below and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+49,"(Ellipse,quadrant=Q2,center_coordinates=[-22, 50],relative_position=['above and right'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q3,center_coordinates=[-78, -39],relative_position=['below and left'], rotation=30, occlusion=Yes,color=red)"
+50,"(Triangle,quadrant=Q1,center_coordinates=[79, 43.833333333333336],relative_position=['above and right'], rotation=0, occlusion=No,color=blue)
+(Triangle,quadrant=Q4,center_coordinates=[56, -60.666666666666664],relative_position=['below and left'], rotation=15, occlusion=No,color=orange)"
+51,"(Circle,quadrant=Q2,center_coordinates=[-68, 74],relative_position=['above and right', 'above and left'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-78, -82],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=green)
+(Square,quadrant=Q3,center_coordinates=[-64, -53],relative_position=['below and right', 'above and right'], rotation=30, occlusion=No,color=green)"
+52,"(Circle,quadrant=Q2,center_coordinates=[-79, 50],relative_position=['above and left'], rotation=0, occlusion=No,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[80, 24],relative_position=['below and right'], rotation=0, occlusion=No,color=orange)"
+53,"(Circle,quadrant=Q2,center_coordinates=[-74, 75],relative_position=['above and left', 'above and left', 'above and left'], rotation=0, occlusion=No,color=orange)
+(Circle,quadrant=Q3,center_coordinates=[-39, -66],relative_position=['below and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[24, -77],relative_position=['below and right', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=blue)
+(Square,quadrant=Q4,center_coordinates=[28, -43],relative_position=['below and right', 'above and right', 'above and left'], rotation=30, occlusion=Yes,color=magenta)"
+54,"(Circle,quadrant=Q2,center_coordinates=[-67, 28],relative_position=['above and right'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q3,center_coordinates=[-78, -33],relative_position=['below and left'], rotation=30, occlusion=Yes,color=yellow)"
+55,"(Ellipse,quadrant=Q1,center_coordinates=[79, 61],relative_position=['above and right', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q3,center_coordinates=[-75, -46],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=blue)
+(Square,quadrant=Q1,center_coordinates=[73, 69],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q1,center_coordinates=[71, 42],relative_position=['below and left', 'above and right', 'below and left'], rotation=30, occlusion=Yes,color=blue)"
+56,"(Ellipse,quadrant=Q1,center_coordinates=[42, 78],relative_position=['above and left', 'above and right'], rotation=15, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[61, -71],relative_position=['below and right', 'below and right'], rotation=30, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[67, -80.5],relative_position=['below and left', 'above and left'], rotation=0, occlusion=No,color=red)"
+57,"(Circle,quadrant=Q1,center_coordinates=[21, 78],relative_position=['above and left', 'above and right'], rotation=0, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q1,center_coordinates=[69, 57],relative_position=['below and right', 'above and right'], rotation=0, occlusion=Yes,color=blue)
+(Rectangle,quadrant=Q3,center_coordinates=[-28, -46],relative_position=['below and left', 'below and left'], rotation=0, occlusion=No,color=blue)"
+58,"(Ellipse,quadrant=Q2,center_coordinates=[-34, 27],relative_position=['below and right', 'above and right', 'above and left'], rotation=30, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[28, 43.0],relative_position=['above and left', 'above and right', 'above and left'], rotation=15, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q3,center_coordinates=[-79, -36.666666666666664],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[22, -90.5],relative_position=['below and right', 'below and right', 'below and right'], rotation=30, occlusion=No,color=yellow)"
+59,"(Circle,quadrant=Q2,center_coordinates=[-24, 72],relative_position=['above and right', 'above and left', 'above and right'], rotation=0, occlusion=Yes,color=orange)
+(Square,quadrant=Q1,center_coordinates=[79, 70],relative_position=['below and right', 'above and right', 'above and right'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-73, -61.666666666666664],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=orange)
+(Triangle,quadrant=Q3,center_coordinates=[-28, -66.5],relative_position=['below and left', 'below and right', 'above and left'], rotation=0, occlusion=No,color=magenta)"
+60,"(Circle,quadrant=Q2,center_coordinates=[-76, 19],relative_position=['below and left', 'below and left'], rotation=0, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q1,center_coordinates=[49, 61],relative_position=['above and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[44, 68.16666666666667],relative_position=['above and right', 'above and left'], rotation=15, occlusion=Yes,color=magenta)"
+61,"(Ellipse,quadrant=Q3,center_coordinates=[-75, -77],relative_position=['above and left', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q4,center_coordinates=[-29, -80],relative_position=['below and right', 'below and right', 'below and left'], rotation=15, occlusion=Yes,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-25, 20],relative_position=['above and right', 'above and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-26, -28],relative_position=['above and left', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=orange)"
+62,"(Rectangle,quadrant=Q4,center_coordinates=[77, -71],relative_position=['below and right'], rotation=15, occlusion=No,color=orange)
+(Square,quadrant=Q2,center_coordinates=[-27, 79],relative_position=['above and left'], rotation=0, occlusion=No,color=red)"
+63,"(Ellipse,quadrant=Q2,center_coordinates=[-79, 77],relative_position=['above and left', 'above and left'], rotation=15, occlusion=No,color=blue)
+(Ellipse,quadrant=Q4,center_coordinates=[34, -78],relative_position=['below and right', 'below and left'], rotation=30, occlusion=No,color=blue)
+(Rectangle,quadrant=Q4,center_coordinates=[86, -83],relative_position=['below and right', 'above and right'], rotation=0, occlusion=No,color=orange)"
+64,"(Ellipse,quadrant=Q1,center_coordinates=[79, 80],relative_position=['above and right', 'below and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q2,center_coordinates=[-77, 68],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=No,color=blue)
+(Square,quadrant=Q1,center_coordinates=[65, 75],relative_position=['above and left', 'above and right', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q2,center_coordinates=[-64, 71],relative_position=['above and left', 'above and left', 'above and left'], rotation=15, occlusion=No,color=red)"
+65,"(Ellipse,quadrant=Q1,center_coordinates=[79, 74],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q3,center_coordinates=[-78, -80],relative_position=['below and left', 'below and left', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-79, 80],relative_position=['below and left', 'above and right', 'above and left'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[77, 34.333333333333336],relative_position=['below and left', 'above and right', 'below and right'], rotation=0, occlusion=No,color=blue)"
+66,"(Rectangle,quadrant=Q2,center_coordinates=[-68, 79],relative_position=['above and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=blue)
+(Rectangle,quadrant=Q4,center_coordinates=[75, -28],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Square,quadrant=Q1,center_coordinates=[41, 76],relative_position=['above and right', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[54, 74.16666666666667],relative_position=['above and right', 'above and left', 'above and right'], rotation=30, occlusion=Yes,color=yellow)"
+67,"(Circle,quadrant=Q3,center_coordinates=[-80, -79],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q4,center_coordinates=[47, -63],relative_position=['above and right', 'below and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q1,center_coordinates=[69, 22],relative_position=['above and right', 'above and left', 'above and right'], rotation=15, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q3,center_coordinates=[33, -40.166666666666664],relative_position=['above and right', 'above and left', 'below and left'], rotation=15, occlusion=Yes,color=blue)"
+68,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 72],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Ellipse,quadrant=Q3,center_coordinates=[-71, -43],relative_position=['below and right', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=red)
+(Rectangle,quadrant=Q1,center_coordinates=[26, 25],relative_position=['below and right', 'above and right', 'below and right'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q2,center_coordinates=[-20, 63],relative_position=['below and right', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=red)"
+69,"(Ellipse,quadrant=Q4,center_coordinates=[53, -63],relative_position=['below and right', 'above and right'], rotation=30, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q2,center_coordinates=[-75, 79],relative_position=['above and left', 'above and right'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-80, -41],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=yellow)"
+70,"(Circle,quadrant=Q2,center_coordinates=[-77, 70],relative_position=['below and left', 'below and left'], rotation=0, occlusion=Yes,color=blue)
+(Ellipse,quadrant=Q2,center_coordinates=[-26, 79],relative_position=['above and right', 'above and left'], rotation=15, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -37],relative_position=['above and right', 'below and right'], rotation=0, occlusion=No,color=red)"
+71,"(Ellipse,quadrant=Q3,center_coordinates=[-31, -73],relative_position=['below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[55, -59],relative_position=['above and right', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q4,center_coordinates=[57, -26],relative_position=['above and right', 'above and left'], rotation=0, occlusion=Yes,color=blue)"
+72,"(Circle,quadrant=Q1,center_coordinates=[20, 81],relative_position=['above and right', 'above and left', 'above and right'], rotation=0, occlusion=No,color=yellow)
+(Rectangle,quadrant=Q4,center_coordinates=[78, -41],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q2,center_coordinates=[-50, 21.333333333333336],relative_position=['below and left', 'above and left', 'above and left'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q4,center_coordinates=[71, -27.666666666666668],relative_position=['below and left', 'above and left', 'below and right'], rotation=30, occlusion=Yes,color=green)"
+73,"(Ellipse,quadrant=Q3,center_coordinates=[-71, -68],relative_position=['below and left', 'below and left'], rotation=15, occlusion=No,color=yellow)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -73],relative_position=['above and right', 'below and right'], rotation=0, occlusion=No,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[21, 58.166666666666664],relative_position=['above and right', 'above and left'], rotation=0, occlusion=No,color=magenta)"
+74,"(Ellipse,quadrant=Q2,center_coordinates=[-71, 50],relative_position=['above and left', 'below and left', 'above and left'], rotation=15, occlusion=No,color=blue)
+(Ellipse,quadrant=Q3,center_coordinates=[-80, -51],relative_position=['below and right', 'below and left', 'below and left'], rotation=30, occlusion=No,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[49, 77],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[47, 26.833333333333332],relative_position=['below and right', 'above and right', 'below and left'], rotation=0, occlusion=Yes,color=red)"
+75,"(Square,quadrant=Q2,center_coordinates=[-78, 79],relative_position=['below and left'], rotation=0, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[49, 74.66666666666667],relative_position=['above and right'], rotation=30, occlusion=Yes,color=magenta)"
+76,"(Circle,quadrant=Q1,center_coordinates=[44, 21],relative_position=['below and right', 'above and right'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-74, 75.5],relative_position=['above and left', 'above and left'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q3,center_coordinates=[-79, -28.166666666666668],relative_position=['below and left', 'below and right'], rotation=15, occlusion=No,color=orange)"
+77,"(Ellipse,quadrant=Q3,center_coordinates=[-27, -65],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[47, 38],relative_position=['above and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q2,center_coordinates=[-24, 72],relative_position=['above and right', 'above and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[46, 34.333333333333336],relative_position=['above and right', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=blue)"
+78,"(Ellipse,quadrant=Q2,center_coordinates=[-78, 73],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=yellow)
+(Ellipse,quadrant=Q1,center_coordinates=[37, 51],relative_position=['below and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=blue)
+(Ellipse,quadrant=Q3,center_coordinates=[-77, -47],relative_position=['below and right', 'below and left', 'above and left'], rotation=30, occlusion=Yes,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-50, -86],relative_position=['below and right', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=orange)"
+79,"(Circle,quadrant=Q1,center_coordinates=[51, 67],relative_position=['above and right', 'below and left', 'above and right'], rotation=0, occlusion=No,color=green)
+(Circle,quadrant=Q3,center_coordinates=[-80, -22],relative_position=['below and left', 'below and left', 'above and left'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -68],relative_position=['below and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[77, -78.83333333333333],relative_position=['below and right', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=magenta)"
+80,"(Circle,quadrant=Q2,center_coordinates=[-79, 77],relative_position=['above and left', 'above and left', 'above and right'], rotation=0, occlusion=Yes,color=green)
+(Circle,quadrant=Q2,center_coordinates=[-70, 65],relative_position=['below and right', 'above and left', 'above and right'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q2,center_coordinates=[-71, 47],relative_position=['below and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q3,center_coordinates=[-27, -23],relative_position=['below and right', 'below and left', 'below and right'], rotation=30, occlusion=No,color=orange)"
+81,"(Circle,quadrant=Q1,center_coordinates=[77, 79],relative_position=['below and right', 'above and right'], rotation=0, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q1,center_coordinates=[78, 74],relative_position=['above and left', 'above and right'], rotation=15, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q2,center_coordinates=[-70, 67],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=red)"
+82,"(Circle,quadrant=Q4,center_coordinates=[30, -78],relative_position=['above and left', 'below and left'], rotation=0, occlusion=No,color=orange)
+(Ellipse,quadrant=Q4,center_coordinates=[86, -76],relative_position=['below and right', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -44],relative_position=['above and right', 'above and left'], rotation=15, occlusion=Yes,color=orange)"
+83,"(Ellipse,quadrant=Q3,center_coordinates=[-75, -79],relative_position=['below and left', 'below and left'], rotation=0, occlusion=Yes,color=red)
+(Square,quadrant=Q2,center_coordinates=[-79, 22],relative_position=['above and right', 'below and left'], rotation=30, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[52, 28.333333333333336],relative_position=['above and right', 'above and right'], rotation=15, occlusion=No,color=orange)"
+84,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 46],relative_position=['above and left', 'above and left', 'below and right'], rotation=15, occlusion=No,color=yellow)
+(Rectangle,quadrant=Q1,center_coordinates=[79, 78],relative_position=['below and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=yellow)
+(Triangle,quadrant=Q3,center_coordinates=[-80, -75.66666666666667],relative_position=['below and left', 'below and left', 'below and left'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q4,center_coordinates=[56, -37.166666666666664],relative_position=['below and right', 'below and left', 'above and right'], rotation=15, occlusion=No,color=green)"
+85,"(Rectangle,quadrant=Q2,center_coordinates=[-77, 37],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=magenta)
+(Rectangle,quadrant=Q3,center_coordinates=[-30, -35],relative_position=['below and right', 'below and left'], rotation=15, occlusion=Yes,color=yellow)
+(Square,quadrant=Q3,center_coordinates=[-22, -45],relative_position=['below and right', 'above and right'], rotation=15, occlusion=Yes,color=yellow)"
+86,"(Square,quadrant=Q4,center_coordinates=[38, -73],relative_position=['below and left', 'below and right', 'below and left'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[28, 60.5],relative_position=['above and right', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[40, 21.666666666666668],relative_position=['above and left', 'below and left', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[78, 33.333333333333336],relative_position=['above and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=magenta)"
+87,"(Circle,quadrant=Q1,center_coordinates=[79, 64],relative_position=['above and right', 'above and right'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q2,center_coordinates=[-70, 38],relative_position=['below and left', 'above and left'], rotation=30, occlusion=No,color=orange)
+(Ellipse,quadrant=Q3,center_coordinates=[-51, -29],relative_position=['below and left', 'below and right'], rotation=30, occlusion=Yes,color=orange)"
+88,"(Ellipse,quadrant=Q2,center_coordinates=[-77, 27],relative_position=['below and left', 'below and left', 'above and left'], rotation=30, occlusion=Yes,color=blue)
+(Rectangle,quadrant=Q1,center_coordinates=[70, 74],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=red)
+(Square,quadrant=Q2,center_coordinates=[-73, 46],relative_position=['above and right', 'below and left', 'above and left'], rotation=0, occlusion=Yes,color=green)
+(Square,quadrant=Q2,center_coordinates=[-72, 55],relative_position=['below and right', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=red)"
+89,"(Ellipse,quadrant=Q4,center_coordinates=[61, -52],relative_position=['below and right', 'above and right'], rotation=30, occlusion=Yes,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-77, 48],relative_position=['above and left', 'above and left'], rotation=30, occlusion=No,color=orange)
+(Square,quadrant=Q3,center_coordinates=[-24, -72],relative_position=['below and left', 'below and right'], rotation=15, occlusion=Yes,color=orange)"
+90,"(Circle,quadrant=Q2,center_coordinates=[-26, 77],relative_position=['above and left', 'below and left', 'above and right'], rotation=0, occlusion=No,color=orange)
+(Circle,quadrant=Q1,center_coordinates=[82, 20],relative_position=['below and right', 'below and right', 'above and right'], rotation=0, occlusion=Yes,color=blue)
+(Ellipse,quadrant=Q2,center_coordinates=[-36, 70],relative_position=['above and left', 'above and left', 'above and right'], rotation=30, occlusion=No,color=green)
+(Square,quadrant=Q2,center_coordinates=[-79, 18],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=red)"
+91,"(Circle,quadrant=Q3,center_coordinates=[-38, -67],relative_position=['below and right'], rotation=0, occlusion=No,color=green)
+(Triangle,quadrant=Q2,center_coordinates=[-36, 65.5],relative_position=['above and left'], rotation=30, occlusion=No,color=magenta)"
+92,"(Ellipse,quadrant=Q1,center_coordinates=[27, 80],relative_position=['above and left'], rotation=0, occlusion=No,color=orange)
+(Rectangle,quadrant=Q4,center_coordinates=[36, -38],relative_position=['below and right'], rotation=30, occlusion=No,color=magenta)"
+93,"(Rectangle,quadrant=Q3,center_coordinates=[-44, -79],relative_position=['below and left', 'above and right', 'below and left'], rotation=0, occlusion=No,color=orange)
+(Rectangle,quadrant=Q4,center_coordinates=[56, -77],relative_position=['above and right', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Square,quadrant=Q2,center_coordinates=[-80, 69],relative_position=['above and left', 'above and left', 'above and left'], rotation=15, occlusion=No,color=red)
+(Square,quadrant=Q4,center_coordinates=[28, -53],relative_position=['below and right', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=green)"
+94,"(Circle,quadrant=Q2,center_coordinates=[-79, 62],relative_position=['below and left', 'above and left', 'above and left'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q1,center_coordinates=[46, 71],relative_position=['above and right', 'above and left', 'above and right'], rotation=15, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[82, -51],relative_position=['below and right', 'below and right', 'below and right'], rotation=30, occlusion=No,color=orange)
+(Square,quadrant=Q1,center_coordinates=[80, 81],relative_position=['below and right', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+95,"(Circle,quadrant=Q2,center_coordinates=[-26, 78],relative_position=['above and left', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q1,center_coordinates=[48, 45],relative_position=['below and right', 'above and right', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q3,center_coordinates=[-24, -32],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=green)
+(Rectangle,quadrant=Q1,center_coordinates=[58, 75],relative_position=['below and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=blue)"
+96,"(Square,quadrant=Q3,center_coordinates=[-21, -72],relative_position=['below and left', 'below and right', 'below and left'], rotation=15, occlusion=No,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-74, -67],relative_position=['above and right', 'below and right', 'below and left'], rotation=30, occlusion=No,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-23, 44.833333333333336],relative_position=['above and right', 'above and left', 'below and left'], rotation=15, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q4,center_coordinates=[80, -77.0],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=No,color=yellow)"
+97,"(Circle,quadrant=Q2,center_coordinates=[-78, 23],relative_position=['below and left', 'below and left', 'above and left'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[79, 62],relative_position=['above and right', 'below and right', 'above and right'], rotation=15, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q4,center_coordinates=[45, -35],relative_position=['above and right', 'below and left', 'below and right'], rotation=0, occlusion=Yes,color=red)
+(Square,quadrant=Q1,center_coordinates=[80, 79],relative_position=['above and right', 'above and left', 'above and right'], rotation=15, occlusion=Yes,color=green)"
+98,"(Rectangle,quadrant=Q1,center_coordinates=[76, 44],relative_position=['below and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q2,center_coordinates=[-80, 51],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-28, -25],relative_position=['below and left', 'below and right', 'above and left'], rotation=30, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-22, -79.16666666666667],relative_position=['below and left', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=red)"
+99,"(Ellipse,quadrant=Q1,center_coordinates=[80, 48],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=No,color=yellow)
+(Ellipse,quadrant=Q3,center_coordinates=[-77, -74],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q2,center_coordinates=[-44, 21],relative_position=['below and left', 'above and right', 'below and right'], rotation=0, occlusion=Yes,color=red)
+(Triangle,quadrant=Q2,center_coordinates=[-71, 69.16666666666667],relative_position=['above and left', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=blue)"
+100,"(Circle,quadrant=Q1,center_coordinates=[38, 79],relative_position=['above and right', 'above and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[72, 33.333333333333336],relative_position=['below and right', 'above and left'], rotation=30, occlusion=Yes,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[70, 22.0],relative_position=['below and left', 'below and right'], rotation=15, occlusion=Yes,color=red)"
+101,"(Square,quadrant=Q1,center_coordinates=[80, 77],relative_position=['above and right'], rotation=15, occlusion=No,color=yellow)
+(Square,quadrant=Q3,center_coordinates=[-76, -83],relative_position=['below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-74, -78],relative_position=['below and left'], rotation=0, occlusion=Yes,color=green)"
+102,"(Circle,quadrant=Q2,center_coordinates=[-80, 24],relative_position=['below and left'], rotation=0, occlusion=No,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[52, 69.66666666666667],relative_position=['above and right'], rotation=30, occlusion=No,color=red)"
+103,"(Ellipse,quadrant=Q2,center_coordinates=[-21, 24],relative_position=['below and left', 'above and left', 'below and left'], rotation=15, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q1,center_coordinates=[30, 44],relative_position=['above and right', 'above and left', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[71, -72],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=No,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[26, 70.66666666666667],relative_position=['above and right', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=green)"
+104,"(Circle,quadrant=Q3,center_coordinates=[-80, -67],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=blue)
+(Circle,quadrant=Q4,center_coordinates=[86, -70],relative_position=['above and right', 'below and right', 'below and right'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q2,center_coordinates=[-79, 44],relative_position=['above and right', 'above and left', 'below and left'], rotation=15, occlusion=Yes,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-58, 74],relative_position=['above and right', 'above and left', 'above and left'], rotation=30, occlusion=No,color=blue)"
+105,"(Circle,quadrant=Q2,center_coordinates=[-77, 67],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[49, -81.66666666666667],relative_position=['below and right', 'below and left'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[61, -84.16666666666667],relative_position=['below and right', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+106,"(Ellipse,quadrant=Q0,center_coordinates=[-75, 57],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[78, 77],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q1,center_coordinates=[38, 71],relative_position=['above and right', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[-25, 76.33333333333333],relative_position=['above and right', 'below and left', 'above and right'], rotation=0, occlusion=Yes,color=magenta)"
+107,"(Circle,quadrant=Q1,center_coordinates=[79, 50],relative_position=['below and right', 'above and right'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q2,center_coordinates=[-74, 66],relative_position=['above and left', 'above and left'], rotation=15, occlusion=Yes,color=magenta)
+(Square,quadrant=Q2,center_coordinates=[-55, 24],relative_position=['below and left', 'below and right'], rotation=0, occlusion=Yes,color=black)"
+108,"(Ellipse,quadrant=Q3,center_coordinates=[-79, -74],relative_position=['below and left', 'below and left'], rotation=15, occlusion=No,color=red)
+(Square,quadrant=Q2,center_coordinates=[-27, 80],relative_position=['above and right', 'above and left'], rotation=30, occlusion=Yes,color=red)
+(Square,quadrant=Q4,center_coordinates=[35, -77],relative_position=['above and right', 'below and right'], rotation=0, occlusion=No,color=red)"
+109,"(Square,quadrant=Q3,center_coordinates=[-21, -51],relative_position=['below and right'], rotation=30, occlusion=No,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-73, 67.66666666666667],relative_position=['above and left'], rotation=15, occlusion=No,color=red)"
+110,"(Circle,quadrant=Q3,center_coordinates=[-66, -45],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=yellow)
+(Triangle,quadrant=Q1,center_coordinates=[39, 40.666666666666664],relative_position=['above and right', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=yellow)
+(Triangle,quadrant=Q1,center_coordinates=[50, 29.166666666666668],relative_position=['above and right', 'below and right', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[75, 67.33333333333333],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=magenta)"
+111,"(Ellipse,quadrant=Q1,center_coordinates=[73, 80],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=green)
+(Ellipse,quadrant=Q2,center_coordinates=[-66, 20],relative_position=['below and left', 'above and left', 'above and right'], rotation=0, occlusion=Yes,color=orange)
+(Square,quadrant=Q3,center_coordinates=[-34, -80],relative_position=['below and left', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-44, 17.666666666666664],relative_position=['below and left', 'below and left', 'above and left'], rotation=30, occlusion=Yes,color=orange)"
+112,"(Circle,quadrant=Q1,center_coordinates=[24, 78],relative_position=['above and left', 'above and right'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[28, 74],relative_position=['below and right', 'above and right'], rotation=15, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[69, 20.833333333333332],relative_position=['below and left', 'below and left'], rotation=30, occlusion=Yes,color=blue)"
+113,"(Circle,quadrant=Q2,center_coordinates=[-77, 24],relative_position=['above and left', 'above and left', 'below and left'], rotation=0, occlusion=No,color=yellow)
+(Circle,quadrant=Q4,center_coordinates=[30, -64],relative_position=['below and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q1,center_coordinates=[80, 65],relative_position=['below and right', 'above and right', 'below and left'], rotation=15, occlusion=No,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[75, -40],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=orange)"
+114,"(Circle,quadrant=Q1,center_coordinates=[71, 50],relative_position=['above and right', 'above and left', 'above and right'], rotation=0, occlusion=No,color=yellow)
+(Square,quadrant=Q2,center_coordinates=[-79, 74],relative_position=['below and left', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[28, -66],relative_position=['below and right', 'below and right', 'below and right'], rotation=30, occlusion=No,color=yellow)
+(Square,quadrant=Q2,center_coordinates=[-76, 21],relative_position=['below and left', 'below and right', 'above and left'], rotation=30, occlusion=Yes,color=red)"
+115,"(Ellipse,quadrant=Q3,center_coordinates=[-58, -68],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=red)
+(Square,quadrant=Q1,center_coordinates=[50, 71],relative_position=['above and right', 'above and left', 'above and right'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-47, -55],relative_position=['above and right', 'below and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-70, -23],relative_position=['above and left', 'below and left', 'above and left'], rotation=0, occlusion=Yes,color=green)"
+116,"(Ellipse,quadrant=Q1,center_coordinates=[71, 36],relative_position=['above and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q2,center_coordinates=[-79, 28],relative_position=['below and left', 'below and left', 'above and left'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[73, 32.333333333333336],relative_position=['below and left', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[78, -25.166666666666668],relative_position=['below and left', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=green)
+(Triangle,quadrant=Q4,center_coordinates=[62, -37.5],relative_position=['above and left', 'below and right', 'below and left'], rotation=15, occlusion=Yes,color=red)"
+117,"(Ellipse,quadrant=Q4,center_coordinates=[90, -78],relative_position=['below and right', 'below and left', 'below and left'], rotation=30, occlusion=No,color=red)
+(Rectangle,quadrant=Q3,center_coordinates=[-27, -74],relative_position=['above and left', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=red)
+(Square,quadrant=Q1,center_coordinates=[38, 26],relative_position=['above and right', 'above and right', 'below and left'], rotation=0, occlusion=Yes,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[72, 29.166666666666664],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=red)"
+118,"(Circle,quadrant=Q1,center_coordinates=[23, 78],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=blue)
+(Rectangle,quadrant=Q4,center_coordinates=[80, -20],relative_position=['below and right', 'below and right'], rotation=15, occlusion=Yes,color=yellow)
+(Triangle,quadrant=Q4,center_coordinates=[21, -83.5],relative_position=['below and right', 'above and left'], rotation=30, occlusion=Yes,color=magenta)"
+119,"(Circle,quadrant=Q1,center_coordinates=[-26, 52],relative_position=['above and left', 'below and right'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[83, -73],relative_position=['below and right', 'below and right'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-78, -47],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=blue)"
+120,"(Square,quadrant=Q2,center_coordinates=[-63, 71],relative_position=['below and left', 'above and left'], rotation=30, occlusion=No,color=yellow)
+(Triangle,quadrant=Q1,center_coordinates=[80, 78.83333333333333],relative_position=['above and right', 'above and right'], rotation=0, occlusion=No,color=yellow)
+(Triangle,quadrant=Q3,center_coordinates=[-69, -34.166666666666664],relative_position=['below and right', 'below and left'], rotation=15, occlusion=No,color=yellow)"
+121,"(Rectangle,quadrant=Q1,center_coordinates=[79, 80],relative_position=['above and right'], rotation=30, occlusion=No,color=red)
+(Square,quadrant=Q2,center_coordinates=[-66, 21],relative_position=['below and left'], rotation=0, occlusion=No,color=yellow)"
+122,"(Ellipse,quadrant=Q1,center_coordinates=[-42, 72],relative_position=['above and left', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=blue)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -78],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=No,color=yellow)
+(Square,quadrant=Q2,center_coordinates=[-27, 22],relative_position=['below and left', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=green)
+(Square,quadrant=Q3,center_coordinates=[-21, -47],relative_position=['below and right', 'above and left', 'below and right'], rotation=0, occlusion=Yes,color=red)"
+123,"(Square,quadrant=Q1,center_coordinates=[-28, 66],relative_position=['below and right', 'above and left', 'above and right'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q2,center_coordinates=[20, 74],relative_position=['above and left', 'above and left', 'above and right'], rotation=30, occlusion=No,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[42, 59.833333333333336],relative_position=['below and right', 'below and right', 'above and right'], rotation=0, occlusion=No,color=yellow)
+(Triangle,quadrant=Q2,center_coordinates=[-78, 44.5],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=yellow)"
+124,"(Circle,quadrant=Q4,center_coordinates=[80, -32],relative_position=['below and right', 'above and right', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q1,center_coordinates=[51, 25],relative_position=['above and left', 'above and right', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q3,center_coordinates=[-77, -34],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=orange)
+(Triangle,quadrant=Q2,center_coordinates=[-20, 22.166666666666664],relative_position=['above and left', 'above and left', 'above and right'], rotation=0, occlusion=Yes,color=green)"
+125,"(Rectangle,quadrant=Q4,center_coordinates=[80, -71],relative_position=['below and right', 'below and right'], rotation=30, occlusion=Yes,color=red)
+(Triangle,quadrant=Q2,center_coordinates=[-20, 23.666666666666664],relative_position=['above and left', 'below and left'], rotation=0, occlusion=No,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[19, 61.166666666666664],relative_position=['above and left', 'above and right'], rotation=0, occlusion=No,color=orange)"
+126,"(Circle,quadrant=Q4,center_coordinates=[82, -72],relative_position=['below and right', 'above and right', 'above and right'], rotation=0, occlusion=No,color=green)
+(Rectangle,quadrant=Q3,center_coordinates=[-75, -77],relative_position=['below and left', 'below and left', 'above and left'], rotation=15, occlusion=Yes,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[68, 69],relative_position=['above and left', 'above and right', 'above and right'], rotation=0, occlusion=No,color=green)
+(Square,quadrant=Q3,center_coordinates=[-76, -58],relative_position=['below and left', 'below and right', 'below and left'], rotation=30, occlusion=Yes,color=yellow)"
+127,"(Circle,quadrant=Q3,center_coordinates=[-80, -79],relative_position=['above and left', 'below and left', 'above and left'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q3,center_coordinates=[-64, -67],relative_position=['below and right', 'below and left', 'below and right'], rotation=0, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q4,center_coordinates=[22, -46],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=yellow)
+(Rectangle,quadrant=Q4,center_coordinates=[76, -36],relative_position=['below and right', 'above and right', 'below and left'], rotation=30, occlusion=No,color=blue)"
+128,"(Circle,quadrant=Q2,center_coordinates=[-78, 79],relative_position=['above and left', 'below and left'], rotation=0, occlusion=No,color=green)
+(Square,quadrant=Q4,center_coordinates=[43, -83],relative_position=['below and right', 'below and left'], rotation=15, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[79, 63.333333333333336],relative_position=['above and right', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+129,"(Ellipse,quadrant=Q4,center_coordinates=[22, -27],relative_position=['below and right'], rotation=15, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q2,center_coordinates=[-38, 16.5],relative_position=['above and left'], rotation=15, occlusion=Yes,color=orange)"
+130,"(Circle,quadrant=Q4,center_coordinates=[62, -68],relative_position=['above and left', 'above and right'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[79, -77],relative_position=['below and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[74, -66],relative_position=['below and left', 'above and left'], rotation=15, occlusion=Yes,color=magenta)"
+131,"(Square,quadrant=Q2,center_coordinates=[-79, 67],relative_position=['above and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[22, 28.666666666666668],relative_position=['below and right'], rotation=0, occlusion=Yes,color=green)"
+132,"(Ellipse,quadrant=Q2,center_coordinates=[-44, 80],relative_position=['above and left', 'above and right'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q3,center_coordinates=[-54, -49.666666666666664],relative_position=['below and left', 'above and right'], rotation=0, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-29, -81.16666666666667],relative_position=['below and right', 'below and left'], rotation=15, occlusion=Yes,color=yellow)"
+133,"(Ellipse,quadrant=Q1,center_coordinates=[42, 64],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -24],relative_position=['below and left', 'below and right', 'above and right'], rotation=0, occlusion=No,color=blue)
+(Triangle,quadrant=Q3,center_coordinates=[-71, -30.666666666666668],relative_position=['below and left', 'above and left', 'above and left'], rotation=30, occlusion=Yes,color=yellow)
+(Triangle,quadrant=Q3,center_coordinates=[-74, -78.16666666666667],relative_position=['below and left', 'below and left', 'below and right'], rotation=30, occlusion=Yes,color=yellow)"
+134,"(Rectangle,quadrant=Q2,center_coordinates=[-55, 74],relative_position=['above and left'], rotation=30, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[80, -75],relative_position=['below and right'], rotation=15, occlusion=No,color=orange)"
+135,"(Circle,quadrant=Q4,center_coordinates=[77, -43],relative_position=['below and right', 'above and right'], rotation=0, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q1,center_coordinates=[80, 83],relative_position=['above and left', 'above and right'], rotation=30, occlusion=No,color=blue)
+(Rectangle,quadrant=Q3,center_coordinates=[-31, -21],relative_position=['below and left', 'below and left'], rotation=30, occlusion=Yes,color=orange)"
+136,"(Ellipse,quadrant=Q1,center_coordinates=[82, 79],relative_position=['above and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Rectangle,quadrant=Q2,center_coordinates=[-29, 54],relative_position=['below and left', 'below and right'], rotation=0, occlusion=No,color=orange)
+(Rectangle,quadrant=Q1,center_coordinates=[25, 77],relative_position=['above and left', 'above and left'], rotation=30, occlusion=Yes,color=blue)"
+137,"(Circle,quadrant=Q4,center_coordinates=[77, -44],relative_position=['below and right', 'below and right'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q2,center_coordinates=[-79, 73],relative_position=['above and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Ellipse,quadrant=Q4,center_coordinates=[65, -37],relative_position=['above and left', 'below and right'], rotation=15, occlusion=Yes,color=red)"
+138,"(Ellipse,quadrant=Q2,center_coordinates=[-79, 20],relative_position=['above and left', 'below and left', 'above and left'], rotation=15, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q1,center_coordinates=[76, 29],relative_position=['below and right', 'below and left', 'above and right'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q1,center_coordinates=[80, 36.333333333333336],relative_position=['above and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[78, 21.666666666666668],relative_position=['below and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)"
+139,"(Circle,quadrant=Q1,center_coordinates=[80, 75],relative_position=['above and right', 'below and right', 'above and right'], rotation=0, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[76, -36],relative_position=['below and left', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-46, -37],relative_position=['below and left', 'below and left', 'above and left'], rotation=0, occlusion=No,color=orange)
+(Square,quadrant=Q4,center_coordinates=[62, -35],relative_position=['above and left', 'above and left', 'below and right'], rotation=0, occlusion=Yes,color=blue)"
+140,"(Ellipse,quadrant=Q1,center_coordinates=[78, 21],relative_position=['above and right', 'below and right'], rotation=30, occlusion=No,color=green)
+(Rectangle,quadrant=Q4,center_coordinates=[74, -77],relative_position=['below and left', 'below and right'], rotation=15, occlusion=No,color=blue)
+(Square,quadrant=Q2,center_coordinates=[-70, 80],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=orange)"
+141,"(Circle,quadrant=Q1,center_coordinates=[61, 31],relative_position=['above and right', 'below and right', 'above and right'], rotation=0, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q2,center_coordinates=[-27, 62],relative_position=['below and left', 'below and right', 'above and right'], rotation=15, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-80, 54],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q3,center_coordinates=[-52, -25],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=Yes,color=yellow)"
+142,"(Ellipse,quadrant=Q1,center_coordinates=[81, 63],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q3,center_coordinates=[-75, -51],relative_position=['below and left', 'below and right', 'below and left'], rotation=30, occlusion=No,color=orange)
+(Triangle,quadrant=Q2,center_coordinates=[-78, 37.666666666666664],relative_position=['below and left', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=green)
+(Triangle,quadrant=Q4,center_coordinates=[34, -61.0],relative_position=['below and left', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=blue)"
+143,"(Ellipse,quadrant=Q2,center_coordinates=[20, 57],relative_position=['above and left', 'above and left'], rotation=15, occlusion=No,color=red)
+(Rectangle,quadrant=Q3,center_coordinates=[-25, -77],relative_position=['below and right', 'below and left'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[23, -72],relative_position=['below and right', 'above and right'], rotation=30, occlusion=Yes,color=red)"
+144,"(Rectangle,quadrant=Q1,center_coordinates=[-77, 60],relative_position=['above and left', 'below and right', 'above and right'], rotation=30, occlusion=No,color=blue)
+(Square,quadrant=Q3,center_coordinates=[-79, -57],relative_position=['below and left', 'below and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q2,center_coordinates=[-21, 42.333333333333336],relative_position=['above and left', 'above and left', 'above and right'], rotation=30, occlusion=Yes,color=blue)
+(Triangle,quadrant=Q4,center_coordinates=[-40, -68.0],relative_position=['below and right', 'below and left', 'below and right'], rotation=30, occlusion=Yes,color=green)"
+145,"(Square,quadrant=Q1,center_coordinates=[-28, 72],relative_position=['above and left', 'above and right', 'above and left'], rotation=30, occlusion=No,color=yellow)
+(Square,quadrant=Q4,center_coordinates=[69, -44],relative_position=['below and right', 'below and right', 'below and left'], rotation=0, occlusion=Yes,color=green)
+(Triangle,quadrant=Q1,center_coordinates=[79, 24.333333333333336],relative_position=['below and right', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[80, -62.833333333333336],relative_position=['below and right', 'above and right', 'below and right'], rotation=0, occlusion=Yes,color=red)"
+146,"(Circle,quadrant=Q1,center_coordinates=[81, 22],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=Yes,color=green)
+(Ellipse,quadrant=Q3,center_coordinates=[-80, -52],relative_position=['below and left', 'above and left', 'below and left'], rotation=0, occlusion=No,color=blue)
+(Ellipse,quadrant=Q4,center_coordinates=[69, -65],relative_position=['below and left', 'below and right', 'below and right'], rotation=30, occlusion=Yes,color=orange)
+(Ellipse,quadrant=Q4,center_coordinates=[75, -31],relative_position=['below and left', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=green)"
+147,"(Circle,quadrant=Q3,center_coordinates=[22, -21],relative_position=['above and left', 'below and right', 'above and left'], rotation=0, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q1,center_coordinates=[61, 80],relative_position=['below and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)
+(Square,quadrant=Q2,center_coordinates=[-33, 34],relative_position=['above and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=green)
+(Square,quadrant=Q3,center_coordinates=[-29, -69],relative_position=['below and left', 'below and left', 'below and right'], rotation=0, occlusion=Yes,color=blue)"
+148,"(Ellipse,quadrant=Q1,center_coordinates=[45, 67],relative_position=['above and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q1,center_coordinates=[79, 73],relative_position=['below and right', 'below and right', 'below and right'], rotation=30, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-46, 75],relative_position=['above and left', 'above and left', 'below and left'], rotation=30, occlusion=No,color=blue)
+(Triangle,quadrant=Q1,center_coordinates=[39, 78.66666666666667],relative_position=['above and right', 'above and right', 'above and left'], rotation=15, occlusion=Yes,color=blue)"
+149,"(Circle,quadrant=Q3,center_coordinates=[-20, -82],relative_position=['below and left'], rotation=0, occlusion=No,color=yellow)
+(Ellipse,quadrant=Q4,center_coordinates=[80, -48],relative_position=['above and right'], rotation=30, occlusion=No,color=magenta)"
+150,"(Circle,quadrant=Q2,center_coordinates=[-80, 78],relative_position=['above and left'], rotation=0, occlusion=No,color=green)
+(Triangle,quadrant=Q3,center_coordinates=[-70, -63.666666666666664],relative_position=['below and right'], rotation=0, occlusion=No,color=yellow)"
+151,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 79],relative_position=['above and left', 'above and left', 'above and left'], rotation=15, occlusion=No,color=green)
+(Rectangle,quadrant=Q1,center_coordinates=[77, 72],relative_position=['below and right', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-37, -74],relative_position=['below and right', 'below and left', 'below and left'], rotation=30, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[47, -66],relative_position=['below and right', 'below and left', 'above and right'], rotation=30, occlusion=Yes,color=magenta)"
+152,"(Circle,quadrant=Q2,center_coordinates=[-69, 80],relative_position=['above and left', 'above and left', 'above and left'], rotation=0, occlusion=No,color=yellow)
+(Rectangle,quadrant=Q1,center_coordinates=[78, 27],relative_position=['below and right', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[77, -22],relative_position=['below and right', 'below and right', 'above and left'], rotation=30, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[80, -80.16666666666667],relative_position=['below and right', 'below and right', 'below and right'], rotation=15, occlusion=No,color=red)"
+153,"(Ellipse,quadrant=Q1,center_coordinates=[79, 50],relative_position=['above and right', 'above and right'], rotation=15, occlusion=No,color=blue)
+(Rectangle,quadrant=Q3,center_coordinates=[-75, -71],relative_position=['below and left', 'below and right'], rotation=30, occlusion=Yes,color=red)
+(Square,quadrant=Q3,center_coordinates=[-80, -23],relative_position=['below and left', 'above and left'], rotation=30, occlusion=Yes,color=yellow)"
+154,"(Ellipse,quadrant=Q4,center_coordinates=[26, -81],relative_position=['below and left', 'below and right', 'below and left'], rotation=15, occlusion=No,color=red)
+(Rectangle,quadrant=Q1,center_coordinates=[75, 34],relative_position=['above and right', 'above and right', 'above and right'], rotation=0, occlusion=No,color=orange)
+(Square,quadrant=Q2,center_coordinates=[-80, 47],relative_position=['above and left', 'below and left', 'above and left'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q3,center_coordinates=[-74, -37],relative_position=['above and left', 'below and left', 'below and right'], rotation=30, occlusion=No,color=white)"
+155,"(Square,quadrant=Q1,center_coordinates=[-75, 72],relative_position=['above and left'], rotation=15, occlusion=No,color=red)
+(Square,quadrant=Q4,center_coordinates=[80, -65],relative_position=['below and right'], rotation=15, occlusion=No,color=green)"
+156,"(Ellipse,quadrant=Q2,center_coordinates=[21, 20],relative_position=['above and right', 'below and left'], rotation=30, occlusion=Yes,color=red)
+(Square,quadrant=Q4,center_coordinates=[78, -43],relative_position=['below and right', 'below and right'], rotation=30, occlusion=No,color=yellow)
+(Triangle,quadrant=Q1,center_coordinates=[19, 44.0],relative_position=['above and left', 'above and left'], rotation=30, occlusion=Yes,color=magenta)"
+157,"(Ellipse,quadrant=Q2,center_coordinates=[20, 79],relative_position=['above and left', 'above and right', 'above and right'], rotation=30, occlusion=Yes,color=red)
+(Rectangle,quadrant=Q4,center_coordinates=[32, -72],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=No,color=red)
+(Square,quadrant=Q3,center_coordinates=[-77, -46],relative_position=['below and left', 'above and left', 'below and left'], rotation=30, occlusion=No,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[31, 23.333333333333336],relative_position=['below and left', 'above and left', 'above and right'], rotation=15, occlusion=Yes,color=magenta)"
+158,"(Ellipse,quadrant=Q1,center_coordinates=[71, 59],relative_position=['below and right', 'above and right'], rotation=30, occlusion=No,color=red)
+(Ellipse,quadrant=Q2,center_coordinates=[-73, 80],relative_position=['above and left', 'above and left'], rotation=0, occlusion=No,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[79, 82.66666666666667],relative_position=['below and left', 'below and right'], rotation=0, occlusion=No,color=red)"
+159,"(Triangle,quadrant=Q1,center_coordinates=[39, 23.333333333333332],relative_position=['above and left'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[86, -90.16666666666667],relative_position=['below and right'], rotation=30, occlusion=No,color=yellow)"
+160,"(Ellipse,quadrant=Q2,center_coordinates=[-39, 78],relative_position=['above and left', 'below and left', 'above and left'], rotation=30, occlusion=No,color=blue)
+(Ellipse,quadrant=Q3,center_coordinates=[-60, -62],relative_position=['below and right', 'below and left', 'above and left'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q4,center_coordinates=[79, -73],relative_position=['below and right', 'above and right', 'below and right'], rotation=15, occlusion=No,color=orange)
+(Rectangle,quadrant=Q1,center_coordinates=[80, 71],relative_position=['above and right', 'above and right', 'above and left'], rotation=30, occlusion=No,color=yellow)"
+161,"(Circle,quadrant=Q1,center_coordinates=[37, 76],relative_position=['above and left', 'below and right', 'above and right'], rotation=0, occlusion=Yes,color=magenta)
+(Ellipse,quadrant=Q1,center_coordinates=[69, 67],relative_position=['below and right', 'below and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q2,center_coordinates=[-77, 57],relative_position=['below and left', 'above and left', 'above and left'], rotation=30, occlusion=No,color=green)
+(Rectangle,quadrant=Q4,center_coordinates=[44, -36],relative_position=['below and left', 'below and left', 'below and right'], rotation=15, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[41, -34],relative_position=['below and left', 'above and right', 'below and right'], rotation=30, occlusion=No,color=yellow)"
+162,"(Ellipse,quadrant=Q1,center_coordinates=[73, 69],relative_position=['above and right', 'above and right'], rotation=30, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q3,center_coordinates=[-54, -27],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=yellow)
+(Triangle,quadrant=Q2,center_coordinates=[-57, 21.833333333333332],relative_position=['below and left', 'above and right'], rotation=15, occlusion=No,color=white)"
+163,"(Ellipse,quadrant=Q1,center_coordinates=[68, 24],relative_position=['above and right', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q3,center_coordinates=[-79, -64],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q4,center_coordinates=[61, -41.666666666666664],relative_position=['below and right', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[78, -44.166666666666664],relative_position=['above and right', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=red)"
+164,"(Circle,quadrant=Q4,center_coordinates=[80, -68],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=No,color=magenta)
+(Ellipse,quadrant=Q3,center_coordinates=[-28, -32],relative_position=['above and left', 'below and right', 'below and left'], rotation=15, occlusion=Yes,color=yellow)
+(Ellipse,quadrant=Q3,center_coordinates=[-25, -55],relative_position=['above and left', 'above and left', 'below and left'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q1,center_coordinates=[46, 79],relative_position=['above and left', 'above and right', 'above and right'], rotation=30, occlusion=No,color=magenta)"
+165,"(Circle,quadrant=Q4,center_coordinates=[80, -76],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=No,color=red)
+(Ellipse,quadrant=Q1,center_coordinates=[24, 63],relative_position=['above and left', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-68, 32],relative_position=['above and left', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q3,center_coordinates=[-56, -37],relative_position=['above and left', 'below and left', 'below and right'], rotation=30, occlusion=Yes,color=orange)"
+166,"(Ellipse,quadrant=Q1,center_coordinates=[21, 73],relative_position=['above and right', 'above and right'], rotation=0, occlusion=Yes,color=red)
+(Square,quadrant=Q2,center_coordinates=[-76, 31],relative_position=['below and left', 'below and left'], rotation=30, occlusion=No,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[45, 60.333333333333336],relative_position=['below and left', 'above and right'], rotation=15, occlusion=Yes,color=magenta)"
+167,"(Circle,quadrant=Q1,center_coordinates=[28, 76],relative_position=['above and right', 'above and left', 'below and right'], rotation=0, occlusion=Yes,color=magenta)
+(Circle,quadrant=Q2,center_coordinates=[-78, 43],relative_position=['below and left', 'below and left', 'below and left'], rotation=0, occlusion=No,color=green)
+(Ellipse,quadrant=Q1,center_coordinates=[30, 58],relative_position=['below and right', 'above and right', 'below and right'], rotation=15, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q2,center_coordinates=[-21, 74.83333333333333],relative_position=['above and left', 'above and right', 'above and left'], rotation=0, occlusion=Yes,color=blue)"
+168,"(Circle,quadrant=Q2,center_coordinates=[-27, 34],relative_position=['below and left', 'above and right'], rotation=0, occlusion=Yes,color=orange)
+(Square,quadrant=Q2,center_coordinates=[-66, 77],relative_position=['above and left', 'above and left'], rotation=30, occlusion=Yes,color=red)
+(Square,quadrant=Q4,center_coordinates=[80, -57],relative_position=['below and right', 'below and right'], rotation=15, occlusion=No,color=red)"
+169,"(Rectangle,quadrant=Q4,center_coordinates=[72, -79],relative_position=['below and right', 'above and left', 'below and right'], rotation=30, occlusion=Yes,color=yellow)
+(Square,quadrant=Q1,center_coordinates=[73, -37],relative_position=['above and left', 'above and left', 'above and right'], rotation=30, occlusion=No,color=orange)
+(Square,quadrant=Q4,center_coordinates=[65, -78],relative_position=['below and right', 'below and right', 'below and right'], rotation=0, occlusion=Yes,color=yellow)
+(Triangle,quadrant=Q3,center_coordinates=[-75, -88.16666666666667],relative_position=['below and left', 'below and left', 'above and left'], rotation=0, occlusion=No,color=red)"
+170,"(Ellipse,quadrant=Q2,center_coordinates=[-80, 74],relative_position=['above and left'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[80, -85.5],relative_position=['below and right'], rotation=30, occlusion=No,color=magenta)"
+171,"(Ellipse,quadrant=Q4,center_coordinates=[79, -21],relative_position=['above and right', 'above and right'], rotation=15, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q3,center_coordinates=[-49, -82],relative_position=['below and left', 'below and left'], rotation=0, occlusion=No,color=red)
+(Triangle,quadrant=Q4,center_coordinates=[35, -65.66666666666667],relative_position=['below and left', 'above and right'], rotation=15, occlusion=Yes,color=blue)"
+172,"(Rectangle,quadrant=Q1,center_coordinates=[36, 78],relative_position=['below and right', 'above and left'], rotation=30, occlusion=Yes,color=magenta)
+(Rectangle,quadrant=Q2,center_coordinates=[-71, 75],relative_position=['above and left', 'above and left'], rotation=15, occlusion=No,color=red)
+(Square,quadrant=Q3,center_coordinates=[-38, -60],relative_position=['below and right', 'below and right'], rotation=0, occlusion=No,color=magenta)"
+173,"(Rectangle,quadrant=Q1,center_coordinates=[76, 78],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=Yes,color=green)
+(Square,quadrant=Q1,center_coordinates=[79, 29],relative_position=['below and left', 'None and right', 'above and right'], rotation=30, occlusion=Yes,color=green)
+(Square,quadrant=Q3,center_coordinates=[-22, -37],relative_position=['below and left', 'None and left', 'above and left'], rotation=30, occlusion=No,color=yellow)
+(Triangle,quadrant=Q4,center_coordinates=[82, -90.83333333333333],relative_position=['below and left', 'below and right', 'below and right'], rotation=0, occlusion=No,color=orange)"
+174,"(Rectangle,quadrant=Q2,center_coordinates=[-62, 21],relative_position=['below and left', 'above and left', 'above and left'], rotation=15, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q2,center_coordinates=[-69, 23],relative_position=['above and right', 'above and left', 'above and left'], rotation=0, occlusion=Yes,color=yellow)
+(Square,quadrant=Q3,center_coordinates=[-22, -35],relative_position=['below and right', 'below and right', 'below and left'], rotation=30, occlusion=No,color=magenta)
+(Triangle,quadrant=Q4,center_coordinates=[80, -87.66666666666667],relative_position=['below and right', 'below and right', 'below and right'], rotation=30, occlusion=No,color=green)"
+175,"(Circle,quadrant=Q3,center_coordinates=[-71, -74],relative_position=['above and left', 'above and left'], rotation=0, occlusion=Yes,color=red)
+(Circle,quadrant=Q3,center_coordinates=[-25, -80],relative_position=['below and right', 'below and left'], rotation=0, occlusion=Yes,color=red)
+(Ellipse,quadrant=Q4,center_coordinates=[38, -80],relative_position=['below and right', 'above and right'], rotation=30, occlusion=No,color=red)"
+176,"(Rectangle,quadrant=Q1,center_coordinates=[73, 65],relative_position=['below and right', 'above and right', 'below and right'], rotation=30, occlusion=Yes,color=green)
+(Rectangle,quadrant=Q2,center_coordinates=[-79, 39],relative_position=['above and left', 'above and left', 'below and left'], rotation=0, occlusion=No,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[75, 72.5],relative_position=['above and left', 'below and right', 'below and right'], rotation=15, occlusion=Yes,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[78, 74.83333333333333],relative_position=['above and left', 'above and right', 'above and left'], rotation=30, occlusion=Yes,color=red)"
+177,"(Ellipse,quadrant=Q3,center_coordinates=[-79, -82],relative_position=['below and left', 'below and left', 'below and left'], rotation=15, occlusion=Yes,color=yellow)
+(Rectangle,quadrant=Q1,center_coordinates=[24, 74],relative_position=['above and right', 'above and left', 'above and left'], rotation=30, occlusion=No,color=orange)
+(Square,quadrant=Q4,center_coordinates=[80, -21],relative_position=['above and right', 'below and right', 'above and right'], rotation=15, occlusion=No,color=green)
+(Triangle,quadrant=Q3,center_coordinates=[-20, -43.666666666666664],relative_position=['above and right', 'below and right', 'below and left'], rotation=0, occlusion=Yes,color=yellow)"
+178,"(Ellipse,quadrant=Q2,center_coordinates=[-72, 26],relative_position=['below and left', 'below and left', 'above and left'], rotation=30, occlusion=No,color=yellow)
+(Ellipse,quadrant=Q3,center_coordinates=[-55, -86],relative_position=['above and right', 'below and left', 'below and left'], rotation=0, occlusion=Yes,color=magenta)
+(Triangle,quadrant=Q1,center_coordinates=[78, 54.333333333333336],relative_position=['above and right', 'above and right', 'above and right'], rotation=15, occlusion=No,color=red)
+(Triangle,quadrant=Q1,center_coordinates=[79, 21.5],relative_position=['above and right', 'above and right', 'below and left'], rotation=15, occlusion=Yes,color=blue)"
+179,"(Circle,quadrant=Q3,center_coordinates=[-79, -80],relative_position=['above and left'], rotation=0, occlusion=No,color=magenta)
+(Square,quadrant=Q4,center_coordinates=[79, -71],relative_position=['below and right'], rotation=15, occlusion=No,color=magenta)"
+180,"(Circle,quadrant=Q3,center_coordinates=[-77, -61],relative_position=['below and left', 'above and left', 'below and left'], rotation=0, occlusion=Yes,color=orange)
+(Rectangle,quadrant=Q1,center_coordinates=[37, 25],relative_position=['above and right', 'above and right', 'above and left'], rotation=15, occlusion=No,color=green)
+(Square,quadrant=Q3,center_coordinates=[-78, -80],relative_position=['below and right', 'below and left', 'below and left'], rotation=30, occlusion=Yes,color=orange)
+(Square,quadrant=Q4,center_coordinates=[79, -27],relative_position=['above and right', 'below and right', 'above and right'], rotation=0, occlusion=No,color=magenta)"

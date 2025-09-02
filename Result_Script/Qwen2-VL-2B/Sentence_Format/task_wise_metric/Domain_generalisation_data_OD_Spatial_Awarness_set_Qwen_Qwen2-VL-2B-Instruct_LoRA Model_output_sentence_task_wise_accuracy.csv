@@ -1,0 +1,17 @@
+Task,Accuracy
+accuracy_total,0.11414811207978409
+accuracy_shapes,0.005
+avg_edit_distance_shapes,5.76
+accuracy_Quadrant,0.02
+avg_edit_distance_quadrant,4.82
+MSE_center_coordinates,78.6035
+accuracy_color,0.0
+avg_edit_distance_color,7.34
+MSE_rotation,4.92
+accuracy_occlusion,0.03
+avg_edit_distance_occlusion,4.9
+precision_recall_f1_shapes,"{'precision': 0.6603333333333333, 'recall': 0.47116666666666673, 'f1': 0.5369967532467532}"
+precision_recall_f1_quadrant,"{'precision': 0.5565000000000001, 'recall': 0.5565000000000001, 'f1': 0.5565000000000001}"
+precision_recall_f1_color,"{'precision': 0.4266666666666667, 'recall': 0.3253333333333333, 'f1': 0.36190692640692645}"
+precision_recall_f1_occlusion,"{'precision': 0.95, 'recall': 0.5509999999999999, 'f1': 0.6789927849927849}"
+precision_recall_f1_total,"{'precision': 0.648375, 'recall': 0.476, 'f1': 0.5335991161616163}"

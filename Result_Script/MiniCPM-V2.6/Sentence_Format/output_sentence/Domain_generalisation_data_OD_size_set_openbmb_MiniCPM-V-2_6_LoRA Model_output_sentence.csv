@@ -1,0 +1,786 @@
+,0
+0,"The total number of shapes in the image is 3
+A yellow Circle is located in the Q3 quadrant, centred at coordinates (-79, -84), with relative positions described as ['below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (65, 72), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (77, 64), with relative positions described as ['above and right', 'below and left'], rotated by 15 degrees, and is not occluded."
+1,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (80, 57), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A green Rectangle is located in the Q3 quadrant, centred at coordinates (-62, -61), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-79, -53.333333333333336), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A yellow Triangle is located in the Q1 quadrant, centred at coordinates (26, 67.0), with relative positions described as ['below and left', 'above and left', 'below and right'], rotated by 0 degrees, and is occluded."
+2,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (52, 73), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (60, -23), with relative positions described as ['below and left', 'above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q4 quadrant, centred at coordinates (28, -75), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-79, 44.0), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 30 degrees, and is not occluded."
+3,"The total number of shapes in the image is 3
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (85, -27), with relative positions described as ['above and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A orange Triangle is located in the Q4 quadrant, centred at coordinates (90, -96.5), with relative positions described as ['below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A grey Square is located in the Q4 quadrant, centred at coordinates (86, -27), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is not occluded."
+4,"The total number of shapes in the image is 3
+A orange Square is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q2 quadrant, centred at coordinates (-75, 46.666666666666664), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-80, 57.0), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+5,"The total number of shapes in the image is 2
+A orange Circle is located in the Q4 quadrant, centred at coordinates (87, -96), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-75, -51), with relative positions described as ['above and left'], rotated by 30 degrees, and is not occluded."
+6,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (78, -50), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A orange Rectangle is located in the Q1 quadrant, centred at coordinates (69, 72), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A yellow Square is located in the Q2 quadrant, centred at coordinates (-24, 36), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-68, 46), with relative positions described as ['above and left', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded."
+7,"The total number of shapes in the image is 4
+A blue Circle is located in the Q1 quadrant, centred at coordinates (80, -23), with relative positions described as ['below and right', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (65, 79), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A yellow Ellipse is located in the Q4 quadrant, centred at coordinates (45, -79), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (76, -29), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 15 degrees, and is occluded."
+8,"The total number of shapes in the image is 3
+A orange Square is located in the Q1 quadrant, centred at coordinates (28, 46), with relative positions described as ['above and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A yellow Rectangle is located in the Q3 quadrant, centred at coordinates (-79, -95), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (68, 22.5), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is occluded."
+9,"The total number of shapes in the image is 4
+A green Rectangle is located in the Q3 quadrant, centred at coordinates (-79, -56), with relative positions described as ['above and left', 'above and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (20, -88), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A red Square is located in the Q4 quadrant, centred at coordinates (65, -74), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A green Square is located in the Q3 quadrant, centred at coordinates (-78, -32), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded."
+10,"The total number of shapes in the image is 2
+A orange Circle is located in the Q1 quadrant, centred at coordinates (76, 80), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded.
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (89, -95), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+11,"The total number of shapes in the image is 4
+A yellow Rectangle is located in the Q1 quadrant, centred at coordinates (35, 62), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A orange Rectangle is located in the Q1 quadrant, centred at coordinates (79, 80), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (69, 23), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A orange Square is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 30 degrees, and is not occluded."
+12,"The total number of shapes in the image is 4
+A red Circle is located in the Q1 quadrant, centred at coordinates (25, 78), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-96, -35), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (88, 77), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A orange Rectangle is located in the Q1 quadrant, centred at coordinates (47, 27), with relative positions described as ['below and right', 'above and right', 'below and left'], rotated by 15 degrees, and is occluded."
+13,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (68, 40), with relative positions described as ['below and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-25, 79), with relative positions described as ['above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (56, 70), with relative positions described as ['below and right', 'below and right'], rotated by 30 degrees, and is occluded."
+14,"The total number of shapes in the image is 4
+A orange Circle is located in the Q4 quadrant, centred at coordinates (27, -80), with relative positions described as ['below and left', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-69, -21), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (94, -70.66666666666667), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q4 quadrant, centred at coordinates (43, -37), with relative positions described as ['above and right', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded."
+15,"The total number of shapes in the image is 2
+A green Circle is located in the Q4 quadrant, centred at coordinates (68, -57), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-59, 31), with relative positions described as ['above and left'], rotated by 30 degrees, and is not occluded."
+16,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (80, 42), with relative positions described as ['above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-97, -66), with relative positions described as ['below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-75, 72), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is not occluded."
+17,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-78, 60), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-23, 80), with relative positions described as ['below and right', 'below and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A yellow Rectangle is located in the Q4 quadrant, centred at coordinates (89, -69), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-26, 73.5), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 30 degrees, and is occluded."
+18,"The total number of shapes in the image is 3
+A red Circle is located in the Q3 quadrant, centred at coordinates (-41, -50), with relative positions described as ['above and left', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-89, -96.5), with relative positions described as ['below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-78, -94.0), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is occluded."
+19,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (23, 57), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-86, 79), with relative positions described as ['below and left', 'below and right', 'above and left'], rotated by 30 degrees, and is not occluded.
+A orange Square is located in the Q1 quadrant, centred at coordinates (83, 70), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (48, -52.5), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 30 degrees, and is not occluded."
+20,"The total number of shapes in the image is 4
+A green Circle is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A red Circle is located in the Q3 quadrant, centred at coordinates (-65, -83), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (23, 29), with relative positions described as ['below and right', 'above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A orange Triangle is located in the Q3 quadrant, centred at coordinates (-35, -65.66666666666667), with relative positions described as ['below and right', 'above and right', 'below and left'], rotated by 15 degrees, and is occluded."
+21,"The total number of shapes in the image is 3
+A green Triangle is located in the Q4 quadrant, centred at coordinates (50, -27.833333333333332), with relative positions described as ['below and right', 'above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-29, 80.66666666666667), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Triangle is located in the Q3 quadrant, centred at coordinates (-74, -93.83333333333333), with relative positions described as ['below and left', 'below and right'], rotated by 0 degrees, and is not occluded."
+22,"The total number of shapes in the image is 2
+A red Circle is located in the Q3 quadrant, centred at coordinates (-79, -40), with relative positions described as ['below and left'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q1 quadrant, centred at coordinates (36, 58), with relative positions described as ['above and right'], rotated by 15 degrees, and is not occluded."
+23,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (87, 90), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A red Square is located in the Q2 quadrant, centred at coordinates (-41, 36), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded.
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-27, 29), with relative positions described as ['below and left', 'above and right'], rotated by 30 degrees, and is occluded."
+24,"The total number of shapes in the image is 5
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-24, -60), with relative positions described as ['above and right', 'below and left', 'below and right'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q1 quadrant, centred at coordinates (49, 78), with relative positions described as ['above and left', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A red Circle is located in the Q3 quadrant, centred at coordinates (-81, -85), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q3 quadrant, centred at coordinates (-64, -62), with relative positions described as ['above and left', 'below and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A red Square is located in the Q3 quadrant, centred at coordinates (-71, -50), with relative positions described as ['above and left', 'above and left', 'below and right'], rotated by 15 degrees, and is occluded."
+25,"The total number of shapes in the image is 3
+A orange Circle is located in the Q4 quadrant, centred at coordinates (51, -28), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 79), with relative positions described as ['above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A red Square is located in the Q4 quadrant, centred at coordinates (76, -37), with relative positions described as ['below and right', 'below and right'], rotated by 0 degrees, and is occluded."
+26,"The total number of shapes in the image is 4
+A blue Rectangle is located in the Q3 quadrant, centred at coordinates (-20, -79), with relative positions described as ['below and left', 'below and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (68, 69), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (78, 83.33333333333333), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (48, -70.5), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded."
+27,"The total number of shapes in the image is 2
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (30, 80), with relative positions described as ['above and right'], rotated by 15 degrees, and is not occluded.
+A orange Triangle is located in the Q3 quadrant, centred at coordinates (-79, -46.833333333333336), with relative positions described as ['below and left'], rotated by 30 degrees, and is not occluded."
+28,"The total number of shapes in the image is 3
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-80, 76), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A blue Rectangle is located in the Q3 quadrant, centred at coordinates (-69, -89.0), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is not occluded.
+A blue Square is located in the Q3 quadrant, centred at coordinates (-46, -89.0), with relative positions described as ['below and right', 'above and right'], rotated by 15 degrees, and is not occluded."
+29,"The total number of shapes in the image is 2
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (85, -73), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q3 quadrant, centred at coordinates (-96, -79.5), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded."
+30,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-79, -25), with relative positions described as ['below and left', 'above and right', 'below and left'], rotated by 15 degrees, and is occluded.
+A blue Ellipse is located in the Q3 quadrant, centred at coordinates (-60, -89), with relative positions described as ['above and right', 'below and right', 'below and left'], rotated by 15 degrees, and is occluded.
+A blue Triangle is located in the Q2 quadrant, centred at coordinates (-21, 54.833333333333336), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A blue Triangle is located in the Q2 quadrant, centred at coordinates (-77, 29.333333333333332), with relative positions described as ['above and left', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded."
+31,"The total number of shapes in the image is 2
+A blue Circle is located in the Q4 quadrant, centred at coordinates (85, -20), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded.
+A green Square is located in the Q2 quadrant, centred at coordinates (-21, 80), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded."
+32,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q1 quadrant, centred at coordinates (75, -32), with relative positions described as ['below and right', 'above and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-98, -86.0), with relative positions described as ['above and left', 'below and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A red Square is located in the Q4 quadrant, centred at coordinates (78, -42), with relative positions described as ['above and right', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (21, 35.666666666666664), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded."
+33,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-25, -60), with relative positions described as ['below and left', 'above and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (81, 49), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-78, -81.66666666666667), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (76, -62.833333333333336), with relative positions described as ['below and right', 'below and left', 'above and right'], rotated by 15 degrees, and is not occluded."
+34,"The total number of shapes in the image is 3
+A orange Circle is located in the Q3 quadrant, centred at coordinates (-46, -25), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-71, 28.166666666666664), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A green Triangle is located in the Q3 quadrant, centred at coordinates (-79, -73.16666666666667), with relative positions described as ['below and left', 'below and left'], rotated by 15 degrees, and is occluded."
+35,"The total number of shapes in the image is 3
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (86, -52), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-27, 30.333333333333332), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A blue Square is located in the Q4 quadrant, centred at coordinates (89, -55), with relative positions described as ['above and right', 'below and right'], rotated by 15 degrees, and is not occluded."
+36,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (80, 37), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A blue Ellipse is located in the Q3 quadrant, centred at coordinates (-79, -75), with relative positions described as ['above and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A green Rectangle is located in the Q2 quadrant, centred at coordinates (-26, 47), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (80, 71.16666666666667), with relative positions described as ['above and left', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded."
+37,"The total number of shapes in the image is 4
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-59, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A yellow Square is located in the Q3 quadrant, centred at coordinates (-78, -66), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (23, 34.0), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (81, -78.83333333333333), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 15 degrees, and is not occluded."
+38,"The total number of shapes in the image is 2
+A blue Circle is located in the Q2 quadrant, centred at coordinates (-48, 35), with relative positions described as ['above and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (37, -51), with relative positions described as ['below and right'], rotated by 0 degrees, and is occluded."
+39,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q1 quadrant, centred at coordinates (57, 80), with relative positions described as ['above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (26, -20), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (79, -61.5), with relative positions described as ['below and right', 'above and right'], rotated by 15 degrees, and is occluded."
+40,"The total number of shapes in the image is 4
+A yellow Circle is located in the Q2 quadrant, centred at coordinates (-80, 71), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Circle is located in the Q2 quadrant, centred at coordinates (-69, 35), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-27, 55), with relative positions described as ['below and right', 'above and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A yellow Triangle is located in the Q1 quadrant, centred at coordinates (38, 80.0), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 15 degrees, and is occluded."
+41,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-79, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (61, -35.5), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A orange Triangle is located in the Q4 quadrant, centred at coordinates (83, -91.5), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Circle is located in the Q4 quadrant, centred at coordinates (49, -70), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded."
+42,"The total number of shapes in the image is 4
+A blue Circle is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Square is located in the Q1 quadrant, centred at coordinates (35, 36), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-77, 37.333333333333336), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q3 quadrant, centred at coordinates (-56, -50.5), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 15 degrees, and is not occluded."
+43,"The total number of shapes in the image is 3
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (61, -59), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q1 quadrant, centred at coordinates (78, 62), with relative positions described as ['above and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (80, -35.333333333333336), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded."
+44,"The total number of shapes in the image is 2
+A orange Rectangle is located in the Q1 quadrant, centred at coordinates (73, 80), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (49, 86), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+45,"The total number of shapes in the image is 4
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-73, 81), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 30 degrees, and is not occluded.
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (26, -89), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A green Triangle is located in the Q3 quadrant, centred at coordinates (-75, -42.0), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A green Circle is located in the Q4 quadrant, centred at coordinates (40, -90), with relative positions described as ['below and right', 'above and left', 'above and right'], rotated by 0 degrees, and is occluded."
+46,"The total number of shapes in the image is 2
+A red Ellipse is located in the Q2 quadrant, centred at coordinates (-39, 75), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded.
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (76, -80), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+47,"The total number of shapes in the image is 5
+A red Ellipse is located in the Q2 quadrant, centred at coordinates (-76, 80), with relative positions described as ['above and left', 'above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q3 quadrant, centred at coordinates (-71, -44), with relative positions described as ['below and right', 'below and left', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (-40, -90), with relative positions described as ['below and right', 'below and right', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (-26, 33.833333333333336), with relative positions described as ['below and right', 'above and left', 'below and right', 'below and left'], rotated by 15 degrees, and is occluded.
+A blue Circle is located in the Q4 quadrant, centred at coordinates (45, -85.0), with relative positions described as ['below and right', 'below and right', 'above and left', 'below and right'], rotated by 0 degrees, and is occluded."
+48,"The total number of shapes in the image is 4
+A orange Circle is located in the Q1 quadrant, centred at coordinates (20, 83), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A red Circle is located in the Q4 quadrant, centred at coordinates (87, -26), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-95, -45), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (73, -23), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded."
+49,"The total number of shapes in the image is 2
+A orange Ellipse is located in the Q3 quadrant, centred at coordinates (-21, 30), with relative positions described as ['above and right'], rotated by 15 degrees, and is occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-79, -48), with relative positions described as ['below and left'], rotated by 30 degrees, and is occluded."
+50,"The total number of shapes in the image is 2
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (83, 46.0), with relative positions described as ['above and right'], rotated by 0 degrees, and is occluded.
+A orange Triangle is located in the Q4 quadrant, centred at coordinates (59, -75.5), with relative positions described as ['below and left'], rotated by 0 degrees, and is occluded."
+51,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q2 quadrant, centred at coordinates (-56, 78), with relative positions described as ['above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A green Square is located in the Q3 quadrant, centred at coordinates (-91, -84), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-56, 54), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+52,"The total number of shapes in the image is 2
+A yellow Circle is located in the Q2 quadrant, centred at coordinates (-80, 57), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded.
+A orange Square is located in the Q1 quadrant, centred at coordinates (83, 24), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+53,"The total number of shapes in the image is 4
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-73, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (36, -71), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is occluded.
+A magenta Rectangle is located in the Q4 quadrant, centred at coordinates (49, -24), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (42, -15.0), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 15 degrees, and is occluded."
+54,"The total number of shapes in the image is 2
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-67, -40), with relative positions described as ['above and right'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-85, -61), with relative positions described as ['below and left'], rotated by 0 degrees, and is occluded."
+55,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-80, 71), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (69, -65), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (68, 52), with relative positions described as ['below and right', 'above and right'], rotated by 30 degrees, and is occluded."
+56,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (65, 80), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (79, -72.66666666666667), with relative positions described as ['below and right', 'below and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (46, -82.66666666666667), with relative positions described as ['below and right', 'above and right', 'below and left'], rotated by 0 degrees, and is not occluded."
+57,"The total number of shapes in the image is 4
+A yellow Circle is located in the Q1 quadrant, centred at coordinates (20, 78), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A blue Ellipse is located in the Q1 quadrant, centred at coordinates (69, 50), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q3 quadrant, centred at coordinates (-61, -67), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Square is located in the Q4 quadrant, centred at coordinates (73, -81), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 15 degrees, and is occluded."
+58,"The total number of shapes in the image is 4
+A blue Ellipse is located in the Q3 quadrant, centred at coordinates (-25, -41), with relative positions described as ['below and left', 'below and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-69, 27.833333333333336), with relative positions described as ['above and right', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q3 quadrant, centred at coordinates (-70, -77.16666666666667), with relative positions described as ['above and right', 'above and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A yellow Square is located in the Q4 quadrant, centred at coordinates (23, -9.666666666666666), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded."
+59,"The total number of shapes in the image is 4
+A orange Ellipse is located in the Q1 quadrant, centred at coordinates (20, 68), with relative positions described as ['above and left', 'below and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A blue Square is located in the Q1 quadrant, centred at coordinates (79, 75), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A magenta Triangle is located in the Q3 quadrant, centred at coordinates (-23, -49.666666666666664), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A orange Triangle is located in the Q3 quadrant, centred at coordinates (-84, -84.66666666666667), with relative positions described as ['below and left', 'above and left', 'below and right'], rotated by 0 degrees, and is not occluded."
+60,"The total number of geometric shapes in the image is 3
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 45), with relative positions described as ['above and left', 'below and right'], rotated by 0 degrees, and is occluded.
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-86, 81), with relative positions described as ['above and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q2 quadrant, centred at coordinates (-27, -22), with relative positions described as ['above and right', 'above and left'], rotated by 30 degrees, and is occluded."
+61,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-76, -51), with relative positions described as ['above and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (80, -52), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Square is located in the Q2 quadrant, centred at coordinates (-29, 47), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (33, -80), with relative positions described as ['above and right', 'above and left', 'below and left'], rotated by 15 degrees, and is occluded."
+62,"The total number of shapes in the image is 3
+A red Rectangle is located in the Q1 quadrant, centred at coordinates (47, 82), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (79, -92), with relative positions described as ['below and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A grey Circle is located in the Q4 quadrant, centred at coordinates (68, -67), with relative positions described as ['below and right', 'above and left'], rotated by 0 degrees, and is occluded."
+63,"The total number of shapes in the image is 3
+A blue Circle is located in the Q4 quadrant, centred at coordinates (37, -69), with relative positions described as ['below and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (85, -82), with relative positions described as ['above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-81, 80), with relative positions described as ['above and None', 'above and left'], rotated by 15 degrees, and is not occluded."
+64,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (80, 73), with relative positions described as ['above and right', 'below and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (86, 69), with relative positions described as ['below and left', 'above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-83, 81), with relative positions described as ['above and left', 'below and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-73, 77), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded."
+65,"The total number of shapes in the image is 4
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (83, 76), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-89, -85), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-78, 81), with relative positions described as ['below and left', 'above and right', 'above and left'], rotated by 15 degrees, and is not occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (48, 26.166666666666668), with relative positions described as ['below and left', 'above and right', 'below and right'], rotated by 0 degrees, and is not occluded."
+66,"The total number of shapes in the image is 4
+A yellow Rectangle is located in the Q1 quadrant, centred at coordinates (76, 80), with relative positions described as ['above and right', 'below and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 80), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q4 quadrant, centred at coordinates (81, -57), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A orange Square is located in the Q1 quadrant, centred at coordinates (70, 78), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded."
+67,"The total number of shapes in the image is 3
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-79, -84), with relative positions described as ['below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (62, 55), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (28, -56.5), with relative positions described as ['above and right', 'below and left'], rotated by 15 degrees, and is occluded."
+68,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-70, -81), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-90, 63), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Rectangle is located in the Q3 quadrant, centred at coordinates (-33, -31), with relative positions described as ['above and right', 'below and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A red Square is located in the Q1 quadrant, centred at coordinates (24, 59), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded."
+69,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (56, -72), with relative positions described as ['below and right', 'above and left'], rotated by 15 degrees, and is not occluded.
+A yellow Square is located in the Q3 quadrant, centred at coordinates (-80, -32), with relative positions described as ['above and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-69, 90), with relative positions described as ['above and None', 'above and right'], rotated by 30 degrees, and is not occluded."
+70,"The total number of shapes in the image is 4
+A red Circle is located in the Q4 quadrant, centred at coordinates (98, -79), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A yellow Ellipse is located in the Q2 quadrant, centred at coordinates (-61, 85), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-71, 76), with relative positions described as ['above and right', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Ellipse is located in the Q1 quadrant, centred at coordinates (48, 69), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+71,"The total number of shapes in the image is 2
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (31, -79), with relative positions described as ['below and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (61, -25), with relative positions described as ['above and right'], rotated by 0 degrees, and is occluded."
+72,"The total number of shapes in the image is 3
+A yellow Circle is located in the Q1 quadrant, centred at coordinates (20, 86), with relative positions described as ['above and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (79, -25), with relative positions described as ['below and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-47, 23.833333333333332), with relative positions described as ['below and left', 'above and left'], rotated by 15 degrees, and is not occluded."
+73,"The total number of shapes in the image is 4
+A magenta Circle is located in the Q4 quadrant, centred at coordinates (85, -76), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-52, -69), with relative positions described as ['above and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-61, -80), with relative positions described as ['above and left', 'above and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (27, 63.0), with relative positions described as ['above and left', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded."
+74,"The total number of shapes in the image is 3
+A blue Circle is located in the Q2 quadrant, centred at coordinates (-61, 54), with relative positions described as ['above and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-80, -37), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (45, 62.0), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is not occluded."
+75,"The total number of shapes in the image is 2
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (36, 84), with relative positions described as ['above and right'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 57), with relative positions described as ['below and left'], rotated by 0 degrees, and is occluded."
+76,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q1 quadrant, centred at coordinates (56, -24), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-89, 79.5), with relative positions described as ['above and left', 'above and None'], rotated by 0 degrees, and is not occluded.
+A orange Triangle is located in the Q2 quadrant, centred at coordinates (-80, 27.0), with relative positions described as ['below and left', 'below and None'], rotated by 15 degrees, and is not occluded."
+77,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-24, 51), with relative positions described as ['above and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (70, -89), with relative positions described as ['below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A blue Square is located in the Q2 quadrant, centred at coordinates (-64, 78), with relative positions described as ['above and left', 'above and right'], rotated by 15 degrees, and is occluded."
+78,"The total number of shapes in the image is 4
+A blue Circle is located in the Q3 quadrant, centred at coordinates (-78, -51), with relative positions described as ['below and left', 'below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q2 quadrant, centred at coordinates (-86, 90), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (18, -89), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Ellipse is located in the Q1 quadrant, centred at coordinates (25, 60), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 0 degrees, and is not occluded."
+79,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (20, 78), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (85, -60), with relative positions described as ['below and right', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q3 quadrant, centred at coordinates (-79, -28), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (80, -90.66666666666667), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded."
+80,"The total number of shapes in the image is 3
+A yellow Circle is located in the Q2 quadrant, centred at coordinates (-80, 76), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-79, 85), with relative positions described as ['above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q2 quadrant, centred at coordinates (-24, 26), with relative positions described as ['below and left', 'below and right'], rotated by 30 degrees, and is not occluded."
+81,"The total number of shapes in the image is 2
+A orange Ellipse is located in the Q1 quadrant, centred at coordinates (84, 70), with relative positions described as ['above and right'], rotated by 30 degrees, and is not occluded.
+A red Circle is located in the Q2 quadrant, centred at coordinates (-79, 59), with relative positions described as ['below and left'], rotated by 0 degrees, and is not occluded."
+82,"The total number of shapes in the image is 2
+A orange Ellipse is located in the Q3 quadrant, centred at coordinates (-79, -40), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (86, -74), with relative positions described as ['below and right'], rotated by 30 degrees, and is not occluded."
+83,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (20, -91), with relative positions described as ['below and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A orange Triangle is located in the Q1 quadrant, centred at coordinates (57, 39.833333333333336), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-90, -32.5), with relative positions described as ['above and left', 'below and left'], rotated by 30 degrees, and is not occluded."
+84,"The total number of shapes in the image is 4
+A yellow Square is located in the Q1 quadrant, centred at coordinates (80, 76), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 15 degrees, and is not occluded.
+A green Triangle is located in the Q4 quadrant, centred at coordinates (52, -38.0), with relative positions described as ['below and left', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A orange Triangle is located in the Q3 quadrant, centred at coordinates (-81, -84.66666666666667), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A red Circle is located in the Q4 quadrant, centred at coordinates (49, -37.166666666666664), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+85,"The total number of shapes in the image is 2
+A yellow Rectangle is located in the Q3 quadrant, centred at coordinates (-45, -70), with relative positions described as ['below and right'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-81, 52), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded."
+86,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (50, -78), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-26, 39.5), with relative positions described as ['above and left', 'above and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (79, -20.0), with relative positions described as ['above and right', 'above and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A green Triangle is located in the Q1 quadrant, centred at coordinates (34, 58.333333333333336), with relative positions described as ['above and left', 'below and left', 'above and right'], rotated by 0 degrees, and is occluded."
+87,"The total number of shapes in the image is 4
+A red Circle is located in the Q1 quadrant, centred at coordinates (78, 50), with relative positions described as ['above and right', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A orange Ellipse is located in the Q3 quadrant, centred at coordinates (-69, -26), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (77, 55), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q1 quadrant, centred at coordinates (79, 42), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded."
+88,"The total number of shapes in the image is 3
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-80, 47), with relative positions described as ['below and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A red Rectangle is located in the Q1 quadrant, centred at coordinates (69, 80), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A green Rectangle is located in the Q2 quadrant, centred at coordinates (-64, 51), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is occluded."
+89,"The total number of shapes in the image is 4
+A blue Ellipse is located in the Q3 quadrant, centred at coordinates (-27, -60), with relative positions described as ['below and right', 'above and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q2 quadrant, centred at coordinates (-68, 69), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-29, -68), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A orange Square is located in the Q4 quadrant, centred at coordinates (56, -67), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 15 degrees, and is occluded."
+90,"The total number of shapes in the image is 3
+A blue Circle is located in the Q4 quadrant, centred at coordinates (79, -65), with relative positions described as ['below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-21, 48), with relative positions described as ['above and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A green Rectangle is located in the Q2 quadrant, centred at coordinates (-90, 80), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is not occluded."
+91,"The total number of shapes in the image is 2
+A green Circle is located in the Q3 quadrant, centred at coordinates (-40, -61), with relative positions described as ['below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-50, 59.166666666666664), with relative positions described as ['above and right'], rotated by 15 degrees, and is not occluded."
+92,"The total number of shapes in the image is 3
+A orange Ellipse is located in the Q1 quadrant, centred at coordinates (29, 76), with relative positions described as ['above and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q4 quadrant, centred at coordinates (35, -52), with relative positions described as ['below and right', 'below and right'], rotated by 30 degrees, and is occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (41, -38), with relative positions described as ['below and left', 'above and left'], rotated by 30 degrees, and is occluded."
+93,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-78, 56), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (59, -26), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 30 degrees, and is occluded.
+A orange Square is located in the Q3 quadrant, centred at coordinates (-46, -74), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 15 degrees, and is occluded.
+A green Square is located in the Q4 quadrant, centred at coordinates (69, -46), with relative positions described as ['below and right', 'above and left', 'above and right'], rotated by 0 degrees, and is not occluded."
+94,"The total number of shapes in the image is 4
+A magenta Circle is located in the Q3 quadrant, centred at coordinates (-75, -28), with relative positions described as ['below and left', 'above and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (69, 68), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q1 quadrant, centred at coordinates (71, 58), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A orange Ellipse is located in the Q4 quadrant, centred at coordinates (86, -80), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 15 degrees, and is not occluded."
+95,"The total number of shapes in the image is 4
+A yellow Circle is located in the Q1 quadrant, centred at coordinates (23, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (56, 47), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q1 quadrant, centred at coordinates (29, 75), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A pink Square is located in the Q1 quadrant, centred at coordinates (58, 37), with relative positions described as ['below and right', 'above and left', 'below and right'], rotated by 0 degrees, and is occluded."
+96,"The total number of shapes in the image is 4
+A blue Rectangle is located in the Q3 quadrant, centred at coordinates (-26, -78), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-79, -70), with relative positions described as ['above and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A orange Triangle is located in the Q2 quadrant, centred at coordinates (-26, 64.66666666666667), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 15 degrees, and is not occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (85, -77.16666666666667), with relative positions described as ['above and right', 'above and left', 'below and right'], rotated by 0 degrees, and is not occluded."
+97,"The total number of shapes in the image is 4
+A green Circle is located in the Q1 quadrant, centred at coordinates (56, -72), with relative positions described as ['above and left', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-20, -59), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (80, -80), with relative positions described as ['above and right', 'above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (77, 72), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 15 degrees, and is not occluded."
+98,"The total number of shapes in the image is 4
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (75, 36), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A blue Square is located in the Q2 quadrant, centred at coordinates (-80, 59), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (23, -87.83333333333333), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A blue Square is located in the Q4 quadrant, centred at coordinates (46, -32), with relative positions described as ['below and left', 'below and right', 'above and left'], rotated by 0 degrees, and is not occluded."
+99,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (80, 53), with relative positions described as ['above and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q3 quadrant, centred at coordinates (-79, -86), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-38, 38), with relative positions described as ['above and left', 'above and left', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q2 quadrant, centred at coordinates (-79, 75.5), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded."
+100,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q1 quadrant, centred at coordinates (27, 80), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (79, 69.5), with relative positions described as ['above and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (74, 68.33333333333333), with relative positions described as ['below and left', 'below and left'], rotated by 0 degrees, and is occluded."
+101,"The total number of shapes in the image is 3
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (50, -87), with relative positions described as ['below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-92, -80), with relative positions described as ['above and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A yellow Square is located in the Q1 quadrant, centred at coordinates (94, 50), with relative positions described as ['above and right', 'above and right'], rotated by 15 degrees, and is not occluded."
+102,"The total number of shapes in the image is 2
+A blue Circle is located in the Q3 quadrant, centred at coordinates (-80, -41), with relative positions described as ['below and left'], rotated by 0 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (56, 72.0), with relative positions described as ['above and right'], rotated by 30 degrees, and is not occluded."
+103,"The total number of shapes in the image is 5
+A orange Ellipse is located in the Q1 quadrant, centred at coordinates (24, 39), with relative positions described as ['below and left', 'above and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q1 quadrant, centred at coordinates (60, 78), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (79, 84), with relative positions described as ['below and right', 'below and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (70, 81.5), with relative positions described as ['below and right', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A pink Square is located in the Q1 quadrant, centred at coordinates (81, 83), with relative positions described as ['above and left', 'below and left', 'above and right'], rotated by 0 degrees, and is occluded."
+104,"The total number of shapes in the image is 3
+A blue Circle is located in the Q2 quadrant, centred at coordinates (-79, 46), with relative positions described as ['below and left', 'above and right', 'below and left'], rotated by 0 degrees, and is not occluded.
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (88, -95), with relative positions described as ['above and right', 'below and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A blue Square is located in the Q2 quadrant, centred at coordinates (-61, 83), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded."
+105,"The total number of shapes in the image is 2
+A red Circle is located in the Q2 quadrant, centred at coordinates (-76, 70), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (51, -93.5), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded."
+106,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (83, 76), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-90, 85), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (22, 77.16666666666667), with relative positions described as ['below and left', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (80, 28), with relative positions described as ['below and left', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded."
+107,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q1 quadrant, centred at coordinates (79, 48), with relative positions described as ['below and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-65, 57), with relative positions described as ['above and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (92, -21), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is not occluded."
+108,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-87, -80), with relative positions described as ['below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A red Square is located in the Q2 quadrant, centred at coordinates (-41, 69), with relative positions described as ['above and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A red Square is located in the Q1 quadrant, centred at coordinates (38, 72), with relative positions described as ['above and right', 'below and right'], rotated by 30 degrees, and is occluded."
+109,"The total number of shapes in the image is 2
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-26, -41), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded.
+A red Triangle is located in the Q2 quadrant, centred at coordinates (-78, 70.33333333333333), with relative positions described as ['above and left'], rotated by 30 degrees, and is not occluded."
+110,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-75, -28), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (69, 77.5), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (67, 57.666666666666664), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A yellow Triangle is located in the Q1 quadrant, centred at coordinates (75, 80.5), with relative positions described as ['above and right', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded."
+111,"The total number of shapes in the image is 4
+A green Circle is located in the Q1 quadrant, centred at coordinates (75, 82), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-39, 60), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q3 quadrant, centred at coordinates (-64, -89), with relative positions described as ['below and left', 'below and right', 'below and left'], rotated by 0 degrees, and is not occluded.
+A blue Square is located in the Q3 quadrant, centred at coordinates (-37, -75), with relative positions described as ['below and left', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+112,"The total number of shapes in the image is 2
+A green Circle is located in the Q1 quadrant, centred at coordinates (34, 67), with relative positions described as ['above and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (79, 25.833333333333336), with relative positions described as ['below and right'], rotated by 30 degrees, and is occluded."
+113,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (80, 72), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-69, -25), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q4 quadrant, centred at coordinates (45, -54), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (80, -90.5), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded."
+114,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (63, 70), with relative positions described as ['above and right', 'above and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-89, 79), with relative positions described as ['below and left', 'above and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q2 quadrant, centred at coordinates (-59, 82), with relative positions described as ['below and left', 'above and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A yellow Square is located in the Q4 quadrant, centred at coordinates (47, -69), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is not occluded."
+115,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-28, -65), with relative positions described as ['below and left', 'below and right', 'below and left'], rotated by 15 degrees, and is occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-29, 60), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A green Square is located in the Q1 quadrant, centred at coordinates (87, 67), with relative positions described as ['above and right', 'below and None', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-37, 49), with relative positions described as ['above and None', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded."
+116,"The total number of shapes in the image is 5
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-61, 74), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-80, 69), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A green Triangle is located in the Q1 quadrant, centred at coordinates (55, 50.666666666666664), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A magenta Triangle is located in the Q3 quadrant, centred at coordinates (-78, -48.833333333333336), with relative positions described as ['below and left', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (73, 74), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 15 degrees, and is occluded."
+117,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (89, -96), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (75, -72), with relative positions described as ['above and left', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q4 quadrant, centred at coordinates (26, -50), with relative positions described as ['above and left', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (69, 20.166666666666668), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded."
+118,"The total number of shapes in the image is 4
+A blue Circle is located in the Q1 quadrant, centred at coordinates (25, 80), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A yellow Rectangle is located in the Q4 quadrant, centred at coordinates (79, -63), with relative positions described as ['below and right', 'above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (40, -96.5), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Square is located in the Q4 quadrant, centred at coordinates (81, -64), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded."
+119,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q2 quadrant, centred at coordinates (-21, 36), with relative positions described as ['above and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (85, -91), with relative positions described as ['below and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A blue Rectangle is located in the Q3 quadrant, centred at coordinates (-79, -47), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded."
+120,"The total number of shapes in the image is 3
+A yellow Rectangle is located in the Q1 quadrant, centred at coordinates (50, 86), with relative positions described as ['below and left', 'above and right'], rotated by 30 degrees, and is occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (87, -21.5), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A yellow Square is located in the Q2 quadrant, centred at coordinates (-59, 83), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded."
+121,"The total number of shapes in the image is 2
+A red Rectangle is located in the Q1 quadrant, centred at coordinates (80, 86), with relative positions described as ['above and right'], rotated by 30 degrees, and is not occluded.
+A yellow Square is located in the Q3 quadrant, centred at coordinates (-74, -51), with relative positions described as ['below and left'], rotated by 0 degrees, and is not occluded."
+122,"The total number of shapes in the image is 4
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-31, 80), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-25, -29), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A green Square is located in the Q3 quadrant, centred at coordinates (-36, -70), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q4 quadrant, centred at coordinates (88, -98), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded."
+123,"The total number of shapes in the image is 4
+A red Square is located in the Q1 quadrant, centred at coordinates (23, 80), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 15 degrees, and is not occluded.
+A yellow Triangle is located in the Q2 quadrant, centred at coordinates (-69, 71.66666666666667), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (58, 27.666666666666668), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A yellow Rectangle is located in the Q4 quadrant, centred at coordinates (32, -58.666666666666664), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 0 degrees, and is not occluded."
+124,"The total number of shapes in the image is 3
+A magenta Circle is located in the Q4 quadrant, centred at coordinates (82, -76), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-69, -51), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Triangle is located in the Q3 quadrant, centred at coordinates (-21, -24.666666666666668), with relative positions described as ['below and left', 'below and right'], rotated by 0 degrees, and is occluded."
+125,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (65, -82), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A orange Square is located in the Q3 quadrant, centred at coordinates (-29, -60), with relative positions described as ['above and left', 'below and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A orange Triangle is located in the Q1 quadrant, centred at coordinates (37, 48.5), with relative positions described as ['above and right', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A orange Triangle is located in the Q2 quadrant, centred at coordinates (-22, 40.833333333333336), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded."
+126,"The total number of shapes in the image is 3
+A green Circle is located in the Q4 quadrant, centred at coordinates (80, -75), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A yellow Rectangle is located in the Q3 quadrant, centred at coordinates (-91, -68), with relative positions described as ['above and left', 'below and left'], rotated by 30 degrees, and is not occluded.
+A green Square is located in the Q2 quadrant, centred at coordinates (-22, 59), with relative positions described as ['above and left', 'above and right'], rotated by 0 degrees, and is occluded."
+127,"The total number of shapes in the image is 4
+A orange Circle is located in the Q3 quadrant, centred at coordinates (-69, -82), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q4 quadrant, centred at coordinates (51, -37), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (75, -77), with relative positions described as ['above and right', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A green Circle is located in the Q3 quadrant, centred at coordinates (-75, -81), with relative positions described as ['below and right', 'below and left', 'above and left'], rotated by 15 degrees, and is occluded."
+128,"The total number of shapes in the image is 3
+A green Circle is located in the Q2 quadrant, centred at coordinates (-70, 80), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (80, 69.5), with relative positions described as ['below and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A green Square is located in the Q4 quadrant, centred at coordinates (45, -97), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is not occluded."
+129,"The total number of shapes in the image is 2
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (21, -39), with relative positions described as ['below and right'], rotated by 15 degrees, and is occluded.
+A orange Triangle is located in the Q2 quadrant, centred at coordinates (-28, 30.666666666666664), with relative positions described as ['above and left'], rotated by 15 degrees, and is occluded."
+130,"The total number of shapes in the image is 2
+A red Circle is located in the Q4 quadrant, centred at coordinates (68, -91), with relative positions described as ['below and left'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (87, -35), with relative positions described as ['above and right'], rotated by 30 degrees, and is occluded."
+131,"The total number of shapes in the image is 3
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-61, 75), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A green Triangle is located in the Q3 quadrant, centred at coordinates (-29, 41.833333333333336), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Circle is located in the Q3 quadrant, centred at coordinates (-37, -45.666666666666664), with relative positions described as ['below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+132,"The total number of shapes in the image is 4
+A orange Ellipse is located in the Q2 quadrant, centred at coordinates (-38, 80), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 15 degrees, and is not occluded.
+A blue Triangle is located in the Q2 quadrant, centred at coordinates (-46, 27.833333333333332), with relative positions described as ['below and right', 'below and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-31, -80.16666666666667), with relative positions described as ['below and right', 'above and left', 'below and right'], rotated by 30 degrees, and is not occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (22, -85.83333333333333), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 30 degrees, and is not occluded."
+133,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (20, 46), with relative positions described as ['above and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (87, -24), with relative positions described as ['below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-90, -70.83333333333333), with relative positions described as ['below and left', 'above and left'], rotated by 30 degrees, and is not occluded."
+134,"The total number of shapes in the image is 2
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-63, 79), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded.
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (80, -80), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded."
+135,"The total number of shapes in the image is 3
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (62, -58), with relative positions described as ['below and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A blue Rectangle is located in the Q1 quadrant, centred at coordinates (90, 78), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-21, 46), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded."
+136,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (87, 70), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-95, -62), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q1 quadrant, centred at coordinates (20, 67), with relative positions described as ['below and left', 'above and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A white Triangle is located in the Q1 quadrant, centred at coordinates (21, 44.333333333333336), with relative positions described as ['below and left', 'above and right', 'below and left'], rotated by 0 degrees, and is occluded."
+137,"The total number of shapes in the image is 2
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left'], rotated by 30 degrees, and is not occluded.
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (65, -58), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded."
+138,"The total number of shapes in the image is 4
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 78), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q3 quadrant, centred at coordinates (-61, -85), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (85, 43.166666666666664), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 30 degrees, and is occluded.
+A blue Square is located in the Q1 quadrant, centred at coordinates (83, 79), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded."
+139,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (80, 47), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (56, -72), with relative positions described as ['below and left', 'below and right'], rotated by 15 degrees, and is occluded.
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-39, -53), with relative positions described as ['below and left', 'above and left'], rotated by 0 degrees, and is not occluded."
+140,"The total number of shapes in the image is 3
+A green Ellipse is located in the Q4 quadrant, centred at coordinates (67, -20), with relative positions described as ['above and right', 'below and left'], rotated by 15 degrees, and is not occluded.
+A blue Rectangle is located in the Q4 quadrant, centred at coordinates (-49, -94), with relative positions described as ['below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A orange Square is located in the Q2 quadrant, centred at coordinates (-80, 79), with relative positions described as ['above and left', 'above and right'], rotated by 0 degrees, and is not occluded."
+141,"The total number of shapes in the image is 4
+A yellow Circle is located in the Q1 quadrant, centred at coordinates (75, 69), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-38, 79), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (28, -26), with relative positions described as ['below and left', 'below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A yellow Triangle is located in the Q2 quadrant, centred at coordinates (-60, 42.166666666666664), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 30 degrees, and is occluded."
+142,"The total number of shapes in the image is 5
+A orange Rectangle is located in the Q3 quadrant, centred at coordinates (-78, -79), with relative positions described as ['below and left', 'below and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A green Triangle is located in the Q2 quadrant, centred at coordinates (-84, 46.0), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (87, 66.83333333333333), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-54, -80.5), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-68, -86.0), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is occluded."
+143,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (20, 59), with relative positions described as ['above and left', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q4 quadrant, centred at coordinates (26, -78), with relative positions described as ['below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (22, -83), with relative positions described as ['below and left', 'above and left'], rotated by 30 degrees, and is not occluded."
+144,"The total number of shapes in the image is 4
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-73, 69), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (84, -60), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A red Square is located in the Q3 quadrant, centred at coordinates (-86, -79), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A blue Triangle is located in the Q3 quadrant, centred at coordinates (-55, 20.666666666666668), with relative positions described as ['below and right', 'above and left', 'below and right'], rotated by 0 degrees, and is occluded."
+145,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (78, -90), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A yellow Square is located in the Q2 quadrant, centred at coordinates (-63, 75), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A green Rectangle is located in the Q3 quadrant, centred at coordinates (-14, -41), with relative positions described as ['above and left', 'below and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (83, -30.5), with relative positions described as ['above and left', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded."
+146,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (82, 30), with relative positions described as ['above and left', 'above and right', 'below and left'], rotated by 0 degrees, and is not occluded.
+A orange Ellipse is located in the Q4 quadrant, centred at coordinates (76, -75), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A blue Ellipse is located in the Q4 quadrant, centred at coordinates (29, -30), with relative positions described as ['below and left', 'above and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-88, -32), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 15 degrees, and is not occluded."
+147,"The total number of shapes in the image is 4
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-21, 26), with relative positions described as ['below and left', 'above and right', 'above and left'], rotated by 0 degrees, and is not occluded.
+A yellow Rectangle is located in the Q1 quadrant, centred at coordinates (50, 78), with relative positions described as ['above and right', 'above and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Rectangle is located in the Q1 quadrant, centred at coordinates (89, 87), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A blue Square is located in the Q3 quadrant, centred at coordinates (-22, -48), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded."
+148,"The total number of shapes in the image is 4
+A green Ellipse is located in the Q1 quadrant, centred at coordinates (79, 83), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-26, 85), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A blue Rectangle is located in the Q2 quadrant, centred at coordinates (-27, 65), with relative positions described as ['below and left', 'below and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A blue Square is located in the Q1 quadrant, centred at coordinates (46, 45), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 30 degrees, and is occluded."
+149,"The total number of shapes in the image is 3
+A yellow Circle is located in the Q4 quadrant, centred at coordinates (20, -89), with relative positions described as ['below and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (79, -61), with relative positions described as ['above and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-39, -85), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is not occluded."
+150,"The total number of shapes in the image is 2
+A green Circle is located in the Q2 quadrant, centred at coordinates (-80, 76), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-71, -59.666666666666664), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+151,"The total number of shapes in the image is 3
+A green Ellipse is located in the Q2 quadrant, centred at coordinates (-61, 80), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (75, 49), with relative positions described as ['below and right', 'above and None'], rotated by 30 degrees, and is not occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (40, -77), with relative positions described as ['below and right', 'below and None'], rotated by 30 degrees, and is not occluded."
+152,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q2 quadrant, centred at coordinates (-78, 83), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q4 quadrant, centred at coordinates (81, -51), with relative positions described as ['below and right', 'above and left', 'below and left'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (86, -90.33333333333333), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q4 quadrant, centred at coordinates (86, -87.16666666666667), with relative positions described as ['below and right', 'above and right', 'above and left'], rotated by 30 degrees, and is occluded."
+153,"The total number of shapes in the image is 3
+A blue Ellipse is located in the Q1 quadrant, centred at coordinates (80, 42), with relative positions described as ['above and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-69, -72), with relative positions described as ['below and left', 'below and right'], rotated by 30 degrees, and is not occluded.
+A yellow Square is located in the Q2 quadrant, centred at coordinates (-80, 33), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded."
+154,"The total number of shapes in the image is 4
+A red Circle is located in the Q4 quadrant, centred at coordinates (25, -96), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A orange Rectangle is located in the Q1 quadrant, centred at coordinates (78, 30), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-75, 52), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (68, 62.0), with relative positions described as ['above and right', 'below and left', 'below and right'], rotated by 0 degrees, and is occluded."
+155,"The total number of shapes in the image is 2
+A red Square is located in the Q2 quadrant, centred at coordinates (-78, 76), with relative positions described as ['above and left'], rotated by 15 degrees, and is not occluded.
+A green Square is located in the Q4 quadrant, centred at coordinates (93, -88), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded."
+156,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (27, 56), with relative positions described as ['below and left', 'above and right'], rotated by 30 degrees, and is occluded.
+A yellow Square is located in the Q4 quadrant, centred at coordinates (75, -48), with relative positions described as ['above and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A magenta Triangle is located in the Q1 quadrant, centred at coordinates (20, 69.33333333333333), with relative positions described as ['above and left', 'above and left'], rotated by 15 degrees, and is occluded."
+157,"The total number of shapes in the image is 5
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (20, 87), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A magenta Rectangle is located in the Q3 quadrant, centred at coordinates (-94, -64), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A red Square is located in the Q3 quadrant, centred at coordinates (-38, -84), with relative positions described as ['below and right', 'above and right', 'below and left'], rotated by 0 degrees, and is not occluded.
+A magenta Square is located in the Q3 quadrant, centred at coordinates (-78, -72), with relative positions described as ['below and right', 'above and right', 'below and right'], rotated by 30 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-26, 22.333333333333332), with relative positions described as ['above and left', 'above and right', 'above and left'], rotated by 15 degrees, and is not occluded."
+158,"The total number of shapes in the image is 3
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-48, 70), with relative positions described as ['above and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A red Ellipse is located in the Q4 quadrant, centred at coordinates (80, -26), with relative positions described as ['below and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (95, 80.0), with relative positions described as ['above and right', 'above and left'], rotated by 0 degrees, and is not occluded."
+159,"The total number of shapes in the image is 2
+A red Triangle is located in the Q4 quadrant, centred at coordinates (30, -21.666666666666668), with relative positions described as ['above and left'], rotated by 30 degrees, and is not occluded.
+A yellow Triangle is located in the Q4 quadrant, centred at coordinates (95, -97.0), with relative positions described as ['below and right'], rotated by 0 degrees, and is not occluded."
+160,"The total number of shapes in the image is 4
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-56, -39), with relative positions described as ['below and left', 'below and left', 'above and right'], rotated by 15 degrees, and is not occluded.
+A blue Ellipse is located in the Q2 quadrant, centred at coordinates (-28, 80), with relative positions described as ['above and right', 'above and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A yellow Rectangle is located in the Q1 quadrant, centred at coordinates (79, 71), with relative positions described as ['above and right', 'below and right', 'above and right'], rotated by 30 degrees, and is not occluded.
+A orange Ellipse is located in the Q4 quadrant, centred at coordinates (79, -62), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded."
+161,"The total number of shapes in the image is 4
+A magenta Ellipse is located in the Q2 quadrant, centred at coordinates (-31, 78), with relative positions described as ['above and left', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A yellow Ellipse is located in the Q1 quadrant, centred at coordinates (39, 45), with relative positions described as ['below and right', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q2 quadrant, centred at coordinates (-67, 47), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (61, -69), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded."
+162,"The total number of shapes in the image is 3
+A yellow Circle is located in the Q1 quadrant, centred at coordinates (76, 50), with relative positions described as ['above and right', 'below and right'], rotated by 0 degrees, and is occluded.
+A yellow Rectangle is located in the Q2 quadrant, centred at coordinates (-49, 32), with relative positions described as ['below and left', 'below and left'], rotated by 30 degrees, and is occluded.
+A yellow Square is located in the Q3 quadrant, centred at coordinates (-48, -36), with relative positions described as ['above and left', 'above and right'], rotated by 30 degrees, and is not occluded."
+163,"The total number of shapes in the image is 4
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (87, 30), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 15 degrees, and is occluded.
+A yellow Ellipse is located in the Q4 quadrant, centred at coordinates (69, -28), with relative positions described as ['below and left', 'above and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A green Ellipse is located in the Q3 quadrant, centred at coordinates (-83, -66), with relative positions described as ['below and left', 'below and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (33, -77.0), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 15 degrees, and is not occluded."
+164,"The total number of shapes in the image is 4
+A magenta Ellipse is located in the Q4 quadrant, centred at coordinates (81, -73), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (56, 69), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 30 degrees, and is not occluded.
+A yellow Triangle is located in the Q2 quadrant, centred at coordinates (-52, 30.333333333333332), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Circle is located in the Q4 quadrant, centred at coordinates (89, -60), with relative positions described as ['above and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded."
+165,"The total number of shapes in the image is 4
+A red Circle is located in the Q4 quadrant, centred at coordinates (86, -90), with relative positions described as ['below and right', 'below and left', 'below and right'], rotated by 0 degrees, and is not occluded.
+A green Rectangle is located in the Q2 quadrant, centred at coordinates (-51, 73), with relative positions described as ['above and left', 'above and left', 'above and right'], rotated by 15 degrees, and is occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-63, 36), with relative positions described as ['above and left', 'below and right', 'below and right'], rotated by 30 degrees, and is occluded.
+A orange Square is located in the Q3 quadrant, centred at coordinates (-71, -40), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 30 degrees, and is occluded."
+166,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q1 quadrant, centred at coordinates (25, 80), with relative positions described as ['above and right', 'above and left'], rotated by 30 degrees, and is occluded.
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-76, 64), with relative positions described as ['below and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A magenta Triangle is located in the Q2 quadrant, centred at coordinates (-68, 60.666666666666664), with relative positions described as ['below and left', 'below and right'], rotated by 30 degrees, and is occluded."
+167,"The total number of shapes in the image is 3
+A green Circle is located in the Q2 quadrant, centred at coordinates (-84, 31), with relative positions described as ['below and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Ellipse is located in the Q1 quadrant, centred at coordinates (21, 59), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (16, 71.66666666666667), with relative positions described as ['below and right', 'below and left'], rotated by 0 degrees, and is occluded."
+168,"The total number of shapes in the image is 3
+A orange Circle is located in the Q1 quadrant, centred at coordinates (45, 62), with relative positions described as ['below and right', 'above and left'], rotated by 0 degrees, and is occluded.
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-79, 83), with relative positions described as ['above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A red Square is located in the Q4 quadrant, centred at coordinates (81, -41), with relative positions described as ['below and right', 'below and right'], rotated by 15 degrees, and is not occluded."
+169,"The total number of shapes in the image is 4
+A orange Rectangle is located in the Q4 quadrant, centred at coordinates (72, -60), with relative positions described as ['above and right', 'below and left', 'above and right'], rotated by 30 degrees, and is occluded.
+A red Rectangle is located in the Q4 quadrant, centred at coordinates (-35, -89.16666666666667), with relative positions described as ['below and left', 'below and left', 'below and right'], rotated by 30 degrees, and is occluded.
+A yellow Square is located in the Q4 quadrant, centred at coordinates (75, -83), with relative positions described as ['above and right', 'above and right', 'below and right'], rotated by 30 degrees, and is occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-83, -67.33333333333333), with relative positions described as ['below and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded."
+170,"The total number of shapes in the image is 3
+A red Ellipse is located in the Q2 quadrant, centred at coordinates (-78, 79), with relative positions described as ['above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (76, -85.5), with relative positions described as ['below and right', 'below and left'], rotated by 15 degrees, and is not occluded.
+A magenta Triangle is located in the Q4 quadrant, centred at coordinates (79, -91.83333333333333), with relative positions described as ['below and right', 'above and right'], rotated by 30 degrees, and is not occluded."
+171,"The total number of shapes in the image is 3
+A yellow Ellipse is located in the Q4 quadrant, centred at coordinates (82, -36), with relative positions described as ['above and right', 'below and right'], rotated by 0 degrees, and is not occluded.
+A red Rectangle is located in the Q3 quadrant, centred at coordinates (-71, -89.5), with relative positions described as ['below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A blue Triangle is located in the Q4 quadrant, centred at coordinates (24, -82.87857142857143), with relative positions described as ['above and left', 'above and right'], rotated by 30 degrees, and is occluded."
+172,"The total number of shapes in the image is 4
+A magenta Rectangle is located in the Q2 quadrant, centred at coordinates (-37, 65), with relative positions described as ['below and left', 'above and right', 'above and right'], rotated by 0 degrees, and is occluded.
+A red Square is located in the Q2 quadrant, centred at coordinates (-71, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A magenta Rectangle is located in the Q3 quadrant, centred at coordinates (-29, -23), with relative positions described as ['below and right', 'below and right', 'above and right'], rotated by 30 degrees, and is occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (36, -81), with relative positions described as ['below and right', 'below and left', 'below and left'], rotated by 0 degrees, and is not occluded."
+173,"The total number of shapes in the image is 4
+A red Rectangle is located in the Q2 quadrant, centred at coordinates (-37, 80), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q1 quadrant, centred at coordinates (69, 75), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 30 degrees, and is occluded.
+A yellow Square is located in the Q1 quadrant, centred at coordinates (51, 36), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 30 degrees, and is not occluded.
+A orange Triangle is located in the Q4 quadrant, centred at coordinates (87, -9.0), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 0 degrees, and is not occluded."
+174,"The total number of shapes in the image is 4
+A yellow Rectangle is located in the Q2 quadrant, centred at coordinates (-69, 75), with relative positions described as ['above and left', 'above and left', 'above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Rectangle is located in the Q1 quadrant, centred at coordinates (38, 28), with relative positions described as ['below and right', 'above and left', 'above and left'], rotated by 15 degrees, and is occluded.
+A magenta Square is located in the Q2 quadrant, centred at coordinates (-48, 51), with relative positions described as ['below and right', 'below and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Triangle is located in the Q4 quadrant, centred at coordinates (79, -82.0), with relative positions described as ['below and right', 'below and right', 'below and right'], rotated by 15 degrees, and is not occluded."
+175,"The total number of shapes in the image is 3
+A red Circle is located in the Q4 quadrant, centred at coordinates (59, -82), with relative positions described as ['above and right', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-67, -71.0), with relative positions described as ['below and left', 'below and left'], rotated by 0 degrees, and is occluded.
+A red Ellipse is located in the Q3 quadrant, centred at coordinates (-62, -79), with relative positions described as ['above and right', 'above and right'], rotated by 0 degrees, and is occluded."
+176,"The total number of shapes in the image is 3
+A red Rectangle is located in the Q1 quadrant, centred at coordinates (62, 54), with relative positions described as ['above and right', 'above and left'], rotated by 15 degrees, and is occluded.
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (58, -59), with relative positions described as ['below and left', 'below and right'], rotated by 15 degrees, and is not occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (70, 61.0), with relative positions described as ['below and right', 'above and right'], rotated by 30 degrees, and is occluded."
+177,"The total number of shapes in the image is 4
+A yellow Ellipse is located in the Q3 quadrant, centred at coordinates (-78, -90), with relative positions described as ['below and left', 'below and left', 'below and left'], rotated by 15 degrees, and is not occluded.
+A green Rectangle is located in the Q4 quadrant, centred at coordinates (86, -28), with relative positions described as ['above and right', 'below and right', 'below and right'], rotated by 15 degrees, and is not occluded.
+A orange Rectangle is located in the Q2 quadrant, centred at coordinates (-23, 51), with relative positions described as ['above and right', 'above and left', 'above and left'], rotated by 30 degrees, and is not occluded.
+A yellow Triangle is located in the Q3 quadrant, centred at coordinates (-25, -54.333333333333336), with relative positions described as ['above and right', 'above and left', 'below and right'], rotated by 15 degrees, and is not occluded."
+178,"The total number of shapes in the image is 5
+A yellow Circle is located in the Q2 quadrant, centred at coordinates (-36, 70), with relative positions described as ['above and left', 'below and right', 'above and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A magenta Ellipse is located in the Q3 quadrant, centred at coordinates (-61, -80), with relative positions described as ['below and right', 'below and left', 'below and right', 'below and left'], rotated by 0 degrees, and is not occluded.
+A blue Triangle is located in the Q1 quadrant, centred at coordinates (80, 40.166666666666664), with relative positions described as ['below and right', 'above and right', 'above and right', 'below and right'], rotated by 15 degrees, and is occluded.
+A red Triangle is located in the Q1 quadrant, centred at coordinates (38, 68.16666666666667), with relative positions described as ['above and right', 'above and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A red Triangle is located in the Q2 quadrant, centred at coordinates (-79, 79.83333333333333), with relative positions described as ['above and left', 'below and left', 'above and left', 'below and left'], rotated by 0 degrees, and is occluded."
+179,"The total number of shapes in the image is 2
+A magenta Circle is located in the Q3 quadrant, centred at coordinates (-79, -60), with relative positions described as ['above and left'], rotated by 0 degrees, and is not occluded.
+A magenta Square is located in the Q4 quadrant, centred at coordinates (81, -75), with relative positions described as ['below and right'], rotated by 15 degrees, and is not occluded."
+180,"The total number of shapes in the image is 4
+A orange Circle is located in the Q3 quadrant, centred at coordinates (-52, -26), with relative positions described as ['above and left', 'below and left', 'above and left'], rotated by 0 degrees, and is occluded.
+A green Rectangle is located in the Q1 quadrant, centred at coordinates (48, 22), with relative positions described as ['below and right', 'below and left', 'above and left'], rotated by 15 degrees, and is not occluded.
+A magenta Square is located in the Q1 quadrant, centred at coordinates (92, 75), with relative positions described as ['above and right', 'above and right', 'above and right'], rotated by 0 degrees, and is not occluded.
+A orange Square is located in the Q3 quadrant, centred at coordinates (-73, -76), with relative positions described as ['below and right', 'below and right', 'below and left'], rotated by 30 degrees, and is occluded."

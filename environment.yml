@@ -1,0 +1,18 @@
+name: compgen
+channels:
+  - defaults
+dependencies:
+  - python=3.10  # Specify the Python version
+  - pip  # Include pip in the environment
+  - pip:
+      - pillow  # For PIL.Image
+      - tqdm  # For progress bar
+      - pdf2image  # For converting PDFs to images
+      - pandas  # For data manipulation
+      - matplotlib  # For visualization
+      - scikit-learn  # For accuracy_score, precision_recall_fscore_support, etc.
+      - editdistance  # For edit distance calculations
+      - scipy  # For linear_sum_assignment
+      - numpy  # For numerical operations
+      - nltk  # For BLEU score and text processing
+
