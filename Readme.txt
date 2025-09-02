@@ -1,3 +1,6 @@
+<!-- Replace the URL below with your paper's link (arXiv / DOI / PDF / project page) -->
+[![Paper](https://img.shields.io/badge/Paper-Open%20Access-b31b1b)](https://arxiv.org/abs/2501.15144)
+
 Instructions for Benchmark Dataset Generation and Metric Evaluation
 
 1. Create the Conda Environment
