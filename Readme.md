@@ -42,3 +42,11 @@ Command Example:
 Note:
 Replace MiniCPM-V2.5 and Sentence_Format with the respective model and output format folders if 
 evaluating results for other configurations.
+
+
+<details>
+  <summary><b>TODO</b></summary>
+
+- [ ] oprimize dataset generation scripts
+
+</details>
