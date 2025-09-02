@@ -1,4 +1,4 @@
-[![Paper](https://arxiv.org/abs/2501.15144)]
+[![Paper](https://img.shields.io/badge/Paper-arXiv:2501.15144-b31b1b)](https://arxiv.org/abs/2501.15144)
 
 Instructions for Benchmark Dataset Generation and Metric Evaluation
 
