@@ -1,3 +1,5 @@
+This is the offical repository for the paper **"Exploring Primitive Visual Measurement Understanding and the Role of Output Format in Learning in Vision-Language Models"**
+
 [![Paper](https://img.shields.io/badge/Paper-arXiv:2501.15144-b31b1b)](https://arxiv.org/abs/2501.15144)
 
 Instructions for Benchmark Dataset Generation and Metric Evaluation
